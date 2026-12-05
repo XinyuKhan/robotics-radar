@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-04T23:13:18.888773+00:00",
- "date_taipei": "2026-12-05",
- "new_repos_since": "2026-12-02",
- "star_baseline_taken_at": "2026-12-03T23:18:42.381130+00:00",
+ "generated_at": "2026-12-05T23:12:46.293483+00:00",
+ "date_taipei": "2026-12-06",
+ "new_repos_since": "2026-12-03",
+ "star_baseline_taken_at": "2026-12-04T23:13:18.888773+00:00",
  "new_repos": [
   {
    "full_name": "Axial-Compute/runout",
    "url": "https://github.com/Axial-Compute/runout",
    "description": "Double-precision GPU clearance, swept disassembly, and wall-thickness verification for CAD assemblies, with direct triangle-mesh contact for MuJoCo Warp.",
-   "stars": 142,
+   "stars": 164,
    "language": "Python",
    "topics": [
     "assembly",
@@ -28,7 +28,7 @@
    "full_name": "michaelrubloff/splat-walkthrough",
    "url": "https://github.com/michaelrubloff/splat-walkthrough",
    "description": "Turn a Gaussian splat into video that looks filmed on a phone. A free skill for Claude Code and other AI coding agents, rendering with Remotion, HyperFrames or PlayCanvas.",
-   "stars": 30,
+   "stars": 69,
    "language": "TypeScript",
    "topics": [
     "3d-reconstruction",
@@ -51,69 +51,82 @@
    "pushed_at": "2026-12-04T15:48:54Z"
   },
   {
-   "full_name": "hku-sail/SdLIP",
-   "url": "https://github.com/hku-sail/SdLIP",
-   "description": "Official code of \"What and Where: Side-Decoupled Language-Image Pre-Training\"",
-   "stars": 27,
-   "language": "Python",
+   "full_name": "joaquin-ortiz-4/world-creator-2026",
+   "url": "https://github.com/joaquin-ortiz-4/world-creator-2026",
+   "description": "World Creator 2026: real-time terrain and landscape generator for Windows 10/11, with procedural erosion filters, GPU heightmap sculpting, biome material layers and node-based distribution for environment artists and level designers.",
+   "stars": 57,
+   "language": "Rust",
    "topics": [
-    "multimodal-llm",
-    "spatial-intelligence",
-    "vision-foundation-model",
-    "vla"
+    "creator",
+    "creator-tools",
+    "creator-workflow",
+    "world",
+    "world-creator-2026",
+    "world-creator-2026-download",
+    "world-creator-2026-free",
+    "world-creator-2026-installer",
+    "world-creator-2026-setup",
+    "world-creator-2026-windows",
+    "world-manager",
+    "world-model",
+    "world-models",
+    "world-of-warcraft",
+    "worldbuilding",
+    "worlded",
+    "worldofmysteries",
+    "worldofwarcraft",
+    "worldquant",
+    "worldquant-brain"
    ],
-   "created_at": "2026-12-02T06:28:48Z",
-   "pushed_at": "2026-12-02T12:57:51Z"
+   "created_at": "2026-12-03T23:46:17Z",
+   "pushed_at": "2026-12-03T23:51:15Z"
   },
   {
-   "full_name": "tum-vision/OrthoSLAM",
-   "url": "https://github.com/tum-vision/OrthoSLAM",
-   "description": "OrthoSLAM: Aerial Localization and Mapping without a Surface Model",
-   "stars": 19,
-   "language": "C++",
-   "topics": [],
-   "created_at": "2026-12-02T15:24:52Z",
-   "pushed_at": "2026-12-04T13:13:00Z"
-  },
-  {
-   "full_name": "npuhandsome/OASIS_NeurIPS",
-   "url": "https://github.com/npuhandsome/OASIS_NeurIPS",
-   "description": "[NeurIPS 2026 Spotlight] Official implementation of OASIS: Observation-Action Space Alignment via SE(3) Trajectory Prediction for Robotic Manipulation.",
-   "stars": 11,
+   "full_name": "frontier-ai-next/ESpaDa",
+   "url": "https://github.com/frontier-ai-next/ESpaDa",
+   "description": "Egocentric image annotation pipeline and VLM-to-VLA transfer experiments.",
+   "stars": 38,
    "language": "Python",
    "topics": [
-    "calvin",
+    "computer-vision",
+    "egocentric-vision",
     "embodied-ai",
-    "libero",
-    "neurips-2026",
-    "robotic-manipulation",
-    "vision-language-action-model",
-    "world-action-model"
+    "image-annotation",
+    "physical-ai",
+    "robotics",
+    "spatial-reasoning",
+    "vision-language-action",
+    "vision-language-model",
+    "visual-question-answering"
    ],
-   "created_at": "2026-12-02T14:05:10Z",
-   "pushed_at": "2026-12-03T13:35:50Z"
+   "created_at": "2026-12-04T11:33:42Z",
+   "pushed_at": "2026-12-04T12:00:50Z"
   },
   {
-   "full_name": "wxx827/EduWM",
-   "url": "https://github.com/wxx827/EduWM",
-   "description": "EduWM: Educational World Models for Prediction, Simulation, and Decision-Making",
-   "stars": 8,
-   "language": "TeX",
-   "topics": [
-    "awesome-list",
-    "education",
-    "knowledge-tracing",
-    "survey",
-    "world-models"
-   ],
-   "created_at": "2026-12-02T02:28:05Z",
-   "pushed_at": "2026-12-04T01:22:57Z"
+   "full_name": "xiyuanyang45/FlashRobo",
+   "url": "https://github.com/xiyuanyang45/FlashRobo",
+   "description": "FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning",
+   "stars": 36,
+   "language": "Python",
+   "topics": [],
+   "created_at": "2026-12-03T07:57:17Z",
+   "pushed_at": "2026-12-04T22:41:05Z"
+  },
+  {
+   "full_name": "nssmd/awesome-robot-use-agents",
+   "url": "https://github.com/nssmd/awesome-robot-use-agents",
+   "description": "Awesome Robot-Use Agents: 600+ verified papers on foundation-model agents that operate robots, organized by a five-axis taxonomy, with a leaderboard snapshot and open-weight models",
+   "stars": 21,
+   "language": "Python",
+   "topics": [],
+   "created_at": "2026-12-04T06:18:21Z",
+   "pushed_at": "2026-12-05T07:33:57Z"
   },
   {
    "full_name": "jielirousui/mobile-robot-gripper",
    "url": "https://github.com/jielirousui/mobile-robot-gripper",
    "description": "Mechanical design and prototype of a mobile robot for multi-shape object handling",
-   "stars": 6,
+   "stars": 8,
    "language": null,
    "topics": [
     "mecanum-wheels",
@@ -128,43 +141,38 @@
    "pushed_at": "2026-12-04T15:51:59Z"
   },
   {
-   "full_name": "romashkoalex-tech/ars-track",
-   "url": "https://github.com/romashkoalex-tech/ars-track",
-   "description": "Local node-based VFX toolkit for camera tracking, Gaussian splatting, mesh reconstruction, and compositing passes.",
-   "stars": 5,
-   "language": "Python",
-   "topics": [
-    "3d-reconstruction",
-    "camera-tracking",
-    "compositing",
-    "gaussian-splatting",
-    "matchmove",
-    "pyside6",
-    "vfx",
-    "windows"
-   ],
-   "created_at": "2026-12-02T09:36:07Z",
-   "pushed_at": "2026-12-02T14:11:28Z"
-  },
-  {
-   "full_name": "nssmd/awesome-robot-use-agents",
-   "url": "https://github.com/nssmd/awesome-robot-use-agents",
-   "description": "Awesome Robot-Use Agents: 600+ verified papers on foundation-model agents that operate robots, organized by a five-axis taxonomy, with a leaderboard snapshot and open-weight models",
-   "stars": 5,
-   "language": "Python",
-   "topics": [],
-   "created_at": "2026-12-04T06:18:21Z",
-   "pushed_at": "2026-12-04T13:35:20Z"
-  },
-  {
    "full_name": "BofangJia/LoopEngine",
    "url": "https://github.com/BofangJia/LoopEngine",
    "description": "Official implementation of LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts",
-   "stars": 5,
+   "stars": 7,
    "language": "Python",
    "topics": [],
    "created_at": "2026-12-03T17:46:16Z",
    "pushed_at": "2026-12-04T07:14:33Z"
+  },
+  {
+   "full_name": "hku-sail/Pi-RUA",
+   "url": "https://github.com/hku-sail/Pi-RUA",
+   "description": "One Config, One Harness to evaluate vision-language agents across swappable runtimes on embodied manipulation and navigation.",
+   "stars": 5,
+   "language": "Python",
+   "topics": [
+    "agent",
+    "robotics",
+    "spatial-intelligence"
+   ],
+   "created_at": "2026-12-05T13:59:33Z",
+   "pushed_at": "2026-12-05T14:41:20Z"
+  },
+  {
+   "full_name": "illimit3/stage-robotics",
+   "url": "https://github.com/illimit3/stage-robotics",
+   "description": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+   "stars": 5,
+   "language": "Python",
+   "topics": [],
+   "created_at": "2026-12-04T02:25:27Z",
+   "pushed_at": "2026-12-04T02:48:28Z"
   },
   {
    "full_name": "VDIGPKU/PSM",
@@ -177,14 +185,36 @@
    "pushed_at": "2026-12-04T02:30:31Z"
   },
   {
-   "full_name": "illimit3/stage-robotics",
-   "url": "https://github.com/illimit3/stage-robotics",
-   "description": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+   "full_name": "EriciusX/MilliCap",
+   "url": "https://github.com/EriciusX/MilliCap",
+   "description": "Millisecond-synchronized keyboard, mouse and screen recording on Windows",
+   "stars": 4,
+   "language": "Python",
+   "topics": [
+    "behavior-cloning",
+    "computer-use",
+    "data-collection",
+    "game-ai",
+    "gui-agent",
+    "imitation-learning",
+    "python",
+    "screen-capture",
+    "screen-recording",
+    "windows",
+    "world-models"
+   ],
+   "created_at": "2026-12-04T09:53:25Z",
+   "pushed_at": "2026-12-04T14:34:41Z"
+  },
+  {
+   "full_name": "ffanyt/Mibot-RUA-Preview",
+   "url": "https://github.com/ffanyt/Mibot-RUA-Preview",
+   "description": "Xiaomi Mibot-RUA-Preview: a harness for in-loop self-improving embodied agents.",
    "stars": 4,
    "language": "Python",
    "topics": [],
-   "created_at": "2026-12-04T02:25:27Z",
-   "pushed_at": "2026-12-04T02:48:28Z"
+   "created_at": "2026-12-03T05:34:31Z",
+   "pushed_at": "2026-12-03T09:56:53Z"
   },
   {
    "full_name": "tulay-hub/Wheeled-Dual-Arm-Robot-MuJoCo-Mobile-Handling-Simulation",
@@ -212,6 +242,16 @@
    "pushed_at": "2026-12-03T02:45:11Z"
   },
   {
+   "full_name": "mll-lab-nu/embodied-olympics",
+   "url": "https://github.com/mll-lab-nu/embodied-olympics",
+   "description": "Embodied Olympics: benchmarking agentic robots in real-time competition",
+   "stars": 3,
+   "language": "Python",
+   "topics": [],
+   "created_at": "2026-12-04T14:22:25Z",
+   "pushed_at": "2026-12-05T08:41:44Z"
+  },
+  {
    "full_name": "xshenhan/robot-policy-suite",
    "url": "https://github.com/xshenhan/robot-policy-suite",
    "description": "",
@@ -222,24 +262,14 @@
    "pushed_at": "2026-12-03T14:23:38Z"
   },
   {
-   "full_name": "xiyuanyang45/FlashRobo",
-   "url": "https://github.com/xiyuanyang45/FlashRobo",
-   "description": "FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning",
+   "full_name": "abdul-basit-ai/Robotic-Arm-Imitation-Learning",
+   "url": "https://github.com/abdul-basit-ai/Robotic-Arm-Imitation-Learning",
+   "description": "We worked on Imitation-learning for apple picking task - from data collection, processing ,policy training to making it work on real Imec robotic arm. ONLY team that made so far that robot can peform most of the task in real-time without external support.",
    "stars": 3,
    "language": "Python",
    "topics": [],
-   "created_at": "2026-12-03T07:57:17Z",
-   "pushed_at": "2026-12-04T22:41:05Z"
-  },
-  {
-   "full_name": "ZhibanpandaRobot/mozi_runtime",
-   "url": "https://github.com/ZhibanpandaRobot/mozi_runtime",
-   "description": "This repo hosts the runtime for an Arduino UNO Q-based desktop humanoid robot. Software splits across two heterogeneous processors: Linux runs the web UI, policy inference, and control-loop scheduling; STM32 firmware handles IMU acquisition and servo bus communication. Upper: decisions and human–rob",
-   "stars": 3,
-   "language": null,
-   "topics": [],
-   "created_at": "2026-12-02T06:07:50Z",
-   "pushed_at": "2026-12-02T06:07:52Z"
+   "created_at": "2026-12-03T06:21:44Z",
+   "pushed_at": "2026-12-05T22:29:32Z"
   },
   {
    "full_name": "yanty123/voxwam",
@@ -252,61 +282,33 @@
    "pushed_at": "2026-12-03T06:58:03Z"
   },
   {
-   "full_name": "spinworks-tech/mujoco-scaling",
-   "url": "https://github.com/spinworks-tech/mujoco-scaling",
-   "description": "Thousands of learned-policy humanoids on one gaming GPU: a field guide to fast MuJoCo, MuJoCo Warp and policy inference",
+   "full_name": "BofangJia/SIP",
+   "url": "https://github.com/BofangJia/SIP",
+   "description": "Official implementation of Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
+   "stars": 3,
+   "language": "Python",
+   "topics": [],
+   "created_at": "2026-12-03T18:05:14Z",
+   "pushed_at": "2026-12-04T08:10:44Z"
+  },
+  {
+   "full_name": "AsterdockSpace/AsterLab",
+   "url": "https://github.com/AsterdockSpace/AsterLab",
+   "description": "ASTERDOCK SPACE 开源计划 · Simulation, layered control and data engine for space robots — on orbit and on the Moon. 空间机器人的仿真、分层控制与数据引擎",
    "stars": 2,
-   "language": null,
+   "language": "Python",
    "topics": [
-    "gpu",
-    "humanoid",
+    "embodied-ai",
+    "lerobot",
     "mujoco",
-    "mujoco-warp",
-    "onnxruntime",
-    "reinforcement-learning",
+    "on-orbit-servicing",
     "robotics",
-    "simulation"
+    "simulation",
+    "space-robotics",
+    "teleoperation"
    ],
-   "created_at": "2026-12-02T23:24:45Z",
-   "pushed_at": "2026-12-02T23:25:21Z"
-  },
-  {
-   "full_name": "HckSir/ros2-smart-vehicle",
-   "url": "https://github.com/HckSir/ros2-smart-vehicle",
-   "description": "ROS 2 smart vehicle: Orbbec Astra + YOLOv8/TensorRT traffic perception, rule-based motion control, WebRTC remote monitoring (Jetson Orin Nano).",
-   "stars": 2,
-   "language": "C++",
-   "topics": [
-    "computer-vision",
-    "edge-ai",
-    "jetson",
-    "robotics",
-    "ros2",
-    "ros2-humble",
-    "tensorrt",
-    "webrtc",
-    "yolov8"
-   ],
-   "created_at": "2026-12-02T11:07:30Z",
-   "pushed_at": "2026-12-02T11:07:48Z"
-  },
-  {
-   "full_name": "father1-bit/smart-car-r8c",
-   "url": "https://github.com/father1-bit/smart-car-r8c",
-   "description": "智能移动机器人（寻迹小车）：Android APP 经 WiFi 发送官方 8 字节二进制帧协议，STM32+FPGA 双口 RAM 多处理器协同，支持四向控制与陀螺仪姿态控制。",
-   "stars": 2,
-   "language": "Java",
-   "topics": [
-    "android",
-    "arduino",
-    "embedded",
-    "iot",
-    "robotics",
-    "stm32",
-    "wifi"
-   ],
-   "created_at": "2026-12-04T12:02:35Z",
-   "pushed_at": "2026-12-04T12:03:36Z"
+   "created_at": "2026-12-05T09:25:34Z",
+   "pushed_at": "2026-12-05T18:46:57Z"
   },
   {
    "full_name": "TarunTomar122/ted-gooseby",
@@ -325,6 +327,24 @@
    ],
    "created_at": "2026-12-03T10:36:40Z",
    "pushed_at": "2026-12-03T10:37:32Z"
+  },
+  {
+   "full_name": "father1-bit/smart-car-r8c",
+   "url": "https://github.com/father1-bit/smart-car-r8c",
+   "description": "智能移动机器人（寻迹小车）：Android APP 经 WiFi 发送官方 8 字节二进制帧协议，STM32+FPGA 双口 RAM 多处理器协同，支持四向控制与陀螺仪姿态控制。",
+   "stars": 2,
+   "language": "Java",
+   "topics": [
+    "android",
+    "arduino",
+    "embedded",
+    "iot",
+    "robotics",
+    "stm32",
+    "wifi"
+   ],
+   "created_at": "2026-12-04T12:02:35Z",
+   "pushed_at": "2026-12-04T12:03:36Z"
   },
   {
    "full_name": "yltpsd/agent-lifelong-slam",
@@ -346,28 +366,66 @@
    "pushed_at": "2026-12-03T06:59:25Z"
   },
   {
-   "full_name": "edenofai/stackchen-local",
-   "url": "https://github.com/edenofai/stackchen-local",
-   "description": "Customized AI bridge and web config for M5Stack StackChan. Run locally on Apple Silicon with LM Studio, Linux/Nvidia/vLLM or connects to OpenAI Realtime.",
+   "full_name": "edenofai/stackchen-saga-patch",
+   "url": "https://github.com/edenofai/stackchen-saga-patch",
+   "description": "Enhanced self-hosted server and GUI configuration for M5Stack StackChan. Run locally on Apple Silicon with LM Studio, Linux/Nvidia/vLLM or connects to OpenAI Realtime. Additional firmware patch to improve mobility, expression and more.",
    "stars": 2,
-   "language": "Python",
+   "language": "C++",
    "topics": [
     "conversational-ai",
+    "desktop-robot",
     "kokoro-tts",
     "lm-studio",
     "local-ai",
     "m5stack",
-    "openai-realtime",
-    "python",
+    "opensource-robots",
     "qwen",
     "robot",
     "robotics",
     "stackchan",
     "voice-assistant",
-    "xiaozhi"
+    "voice-robot"
    ],
    "created_at": "2026-12-03T00:26:14Z",
-   "pushed_at": "2026-12-04T02:22:10Z"
+   "pushed_at": "2026-12-05T12:22:30Z"
+  },
+  {
+   "full_name": "AsterdockSpace/AsterStudio",
+   "url": "https://github.com/AsterdockSpace/AsterStudio",
+   "description": "ASTERDOCK SPACE 开源计划 · 空间机器人的训练、评测与星地运控平台 | Open platform for training, evaluating and operating space-robot policies — on orbit and on the Moon.",
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": [
+    "embodied-ai",
+    "free-floating",
+    "imitation-learning",
+    "lerobot",
+    "motion-planning",
+    "mujoco",
+    "on-orbit-servicing",
+    "robotics",
+    "simulation",
+    "space-robotics"
+   ],
+   "created_at": "2026-12-05T09:33:10Z",
+   "pushed_at": "2026-12-05T19:01:12Z"
+  },
+  {
+   "full_name": "adaptive-vla-reasoning/adaptive-vla-reasoning",
+   "url": "https://github.com/adaptive-vla-reasoning/adaptive-vla-reasoning",
+   "description": "AWARE: Think Less, Act Better - Adaptive Reasoning for Vision-Language-Action Models",
+   "stars": 2,
+   "language": "Python",
+   "topics": [
+    "chain-of-thought",
+    "embodied-reasoning",
+    "libero",
+    "openvla",
+    "robotics",
+    "vision-language-action"
+   ],
+   "created_at": "2026-12-03T20:35:05Z",
+   "pushed_at": "2026-12-04T10:47:13Z"
   },
   {
    "full_name": "Roban-AI/levels-of-embodied-intelligence",
@@ -386,41 +444,28 @@
     "world-models"
    ],
    "created_at": "2026-12-04T05:55:30Z",
-   "pushed_at": "2026-12-04T08:56:48Z"
+   "pushed_at": "2026-12-05T06:10:50Z"
   },
   {
-   "full_name": "JerryPlain/AiNexGym",
-   "url": "https://github.com/JerryPlain/AiNexGym",
-   "description": "Reinforcement-learned walking for the AiNex humanoid in the Genesis simulator: environment, trained policy, evaluation and figures.",
+   "full_name": "akeanti/nuri",
+   "url": "https://github.com/akeanti/nuri",
+   "description": "A robot with a face that turns tape mazes into a game for children. ESP32, no app, no internet, and a simulator you can run in your browser.",
    "stars": 2,
-   "language": "Python",
+   "language": "C++",
    "topics": [
-    "genesis",
-    "humanoid",
-    "locomotion",
-    "ppo",
-    "reinforcement-learning",
-    "robotics"
-   ],
-   "created_at": "2026-12-02T18:10:11Z",
-   "pushed_at": "2026-12-04T17:10:37Z"
-  },
-  {
-   "full_name": "FlowerNeverFade/Not-Where-You-Think",
-   "url": "https://github.com/FlowerNeverFade/Not-Where-You-Think",
-   "description": "Not Where You Think: Which Steps Matter to Robot Policies. Code and released results of the breaking and fixing measures.",
-   "stars": 2,
-   "language": "Python",
-   "topics": [
-    "libero",
-    "robocasa",
-    "robot-learning",
-    "robot-manipulation",
+    "arduino",
+    "education",
+    "esp32",
+    "kids",
+    "line-follower",
+    "maze-solver",
+    "oled",
     "robotics",
-    "vision-language-action"
+    "simulator",
+    "stem"
    ],
-   "created_at": "2026-12-02T02:52:00Z",
-   "pushed_at": "2026-12-03T11:01:38Z"
+   "created_at": "2026-12-05T11:18:35Z",
+   "pushed_at": "2026-12-05T11:22:47Z"
   },
   {
    "full_name": "robbyant-research/VLD-WAM",
@@ -437,14 +482,22 @@
    "pushed_at": "2026-12-04T08:50:27Z"
   },
   {
-   "full_name": "ffanyt/Mibot-RUA-Preview",
-   "url": "https://github.com/ffanyt/Mibot-RUA-Preview",
-   "description": "Xiaomi Mibot-RUA-Preview: a harness for in-loop self-improving embodied agents.",
+   "full_name": "s4meer-dev/roomscan-recon",
+   "url": "https://github.com/s4meer-dev/roomscan-recon",
+   "description": "3D Processing & Reconstruction (Part 2): FastAPI server, COLMAP SfM, monocular depth, TSDF meshing and a Studio dashboard",
    "stars": 2,
    "language": "Python",
-   "topics": [],
-   "created_at": "2026-12-03T05:34:31Z",
-   "pushed_at": "2026-12-03T09:56:53Z"
+   "topics": [
+    "3d-reconstruction",
+    "colmap",
+    "computer-vision",
+    "depth-estimation",
+    "fastapi",
+    "photogrammetry",
+    "python"
+   ],
+   "created_at": "2026-12-04T04:48:35Z",
+   "pushed_at": "2026-12-05T09:35:06Z"
   },
   {
    "full_name": "Embodion/BennuFork",
@@ -457,55 +510,14 @@
    "pushed_at": "2026-12-04T08:01:51Z"
   },
   {
-   "full_name": "abdul-basit-ai/Physical-AI-Robotics-Hackathon",
-   "url": "https://github.com/abdul-basit-ai/Physical-AI-Robotics-Hackathon",
-   "description": "We worked on Imitation-learning for apple picking task - from data collection, processing , policy training to making it work on real Imec robotic arm. ONLY team that made so far in 10-12 hours that robot can peform most of the task in real-time without external support.",
+   "full_name": "iit-DLSLab/CR-GS-SLAM",
+   "url": "https://github.com/iit-DLSLab/CR-GS-SLAM",
+   "description": "",
    "stars": 2,
-   "language": "Python",
+   "language": null,
    "topics": [],
-   "created_at": "2026-12-03T06:21:44Z",
-   "pushed_at": "2026-12-04T18:25:42Z"
-  },
-  {
-   "full_name": "dae-wzs2004/World-Model-Multimodal-Data-Platform",
-   "url": "https://github.com/dae-wzs2004/World-Model-Multimodal-Data-Platform",
-   "description": "A world-model-driven platform for multimodal synthetic data, bringing together scenario editing, controllable video and LiDAR generation, domain augmentation, quality evaluation, and data asset management for autonomous driving and embodied AI.",
-   "stars": 2,
-   "language": "Python",
-   "topics": [],
-   "created_at": "2026-12-02T06:26:50Z",
-   "pushed_at": "2026-12-02T06:43:50Z"
-  },
-  {
-   "full_name": "BofangJia/SIP",
-   "url": "https://github.com/BofangJia/SIP",
-   "description": "Official implementation of Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
-   "stars": 2,
-   "language": "Python",
-   "topics": [],
-   "created_at": "2026-12-03T18:05:14Z",
-   "pushed_at": "2026-12-04T08:10:44Z"
-  },
-  {
-   "full_name": "priyanrajj-hub/VIT---CLASH-OF-COMMITS---META-MONKEY",
-   "url": "https://github.com/priyanrajj-hub/VIT---CLASH-OF-COMMITS---META-MONKEY",
-   "description": "4WD autonomous green-line-following robot: Raspberry Pi 4 OpenCV ROI vision + Arduino Uno fail-safe motor/ultrasonic controller + interactive web simulator",
-   "stars": 1,
-   "language": "Python",
-   "topics": [
-    "4wd-robot",
-    "arduino",
-    "autonomous-robot",
-    "computer-vision",
-    "embedded-systems",
-    "line-follower",
-    "opencv",
-    "python",
-    "raspberry-pi",
-    "robotics"
-   ],
-   "created_at": "2026-12-04T12:56:44Z",
-   "pushed_at": "2026-12-04T19:25:42Z"
+   "created_at": "2026-12-03T16:05:03Z",
+   "pushed_at": "2026-12-04T11:17:22Z"
   },
   {
    "full_name": "mdnam-2004/ros2-autonomous-mobile-robot",
@@ -531,21 +543,75 @@
    "pushed_at": "2026-12-03T12:04:41Z"
   },
   {
-   "full_name": "CVC-Lab/c-phast",
-   "url": "https://github.com/CVC-Lab/c-phast",
-   "description": "C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer",
+   "full_name": "priyanrajj-hub/VIT---CLASH-OF-COMMITS---META-MONKEY",
+   "url": "https://github.com/priyanrajj-hub/VIT---CLASH-OF-COMMITS---META-MONKEY",
+   "description": "4WD autonomous green-line-following robot: Raspberry Pi 4 OpenCV ROI vision + Arduino Uno fail-safe motor/ultrasonic controller + interactive web simulator",
    "stars": 1,
    "language": "Python",
    "topics": [
-    "physics-informed-ml",
-    "port-hamiltonian",
-    "pytorch",
-    "quadruped",
-    "robotics",
-    "world-models"
+    "4wd-robot",
+    "arduino",
+    "autonomous-robot",
+    "computer-vision",
+    "embedded-systems",
+    "line-follower",
+    "opencv",
+    "python",
+    "raspberry-pi",
+    "robotics"
    ],
-   "created_at": "2026-12-02T18:31:04Z",
-   "pushed_at": "2026-12-02T18:31:17Z"
+   "created_at": "2026-12-04T12:56:44Z",
+   "pushed_at": "2026-12-04T19:25:42Z"
+  },
+  {
+   "full_name": "lorepieri8/openarm2-fingers",
+   "url": "https://github.com/lorepieri8/openarm2-fingers",
+   "description": "3D‑printable replacement fingers for the OpenArm 2.0 gripper",
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "fingers",
+    "gripper",
+    "manipulator-robotics",
+    "openarm",
+    "robotic-arm",
+    "robotics"
+   ],
+   "created_at": "2026-12-04T16:40:25Z",
+   "pushed_at": "2026-12-04T16:41:17Z"
+  },
+  {
+   "full_name": "elanklatif-boop/howsure",
+   "url": "https://github.com/elanklatif-boop/howsure",
+   "description": "How sure can you be about a robot test result? Honest ranges, A vs B, and failure reasons.",
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "evaluation",
+    "lerobot",
+    "robot-learning",
+    "robotics",
+    "so101",
+    "statistics"
+   ],
+   "created_at": "2026-12-03T01:55:37Z",
+   "pushed_at": "2026-12-05T22:46:30Z"
+  },
+  {
+   "full_name": "sweetorange5/mujoco-zh-cn",
+   "url": "https://github.com/sweetorange5/mujoco-zh-cn",
+   "description": "MuJoCo 3.9.0 简体中文版 · Linux 便携资源包、机械臂插销示例、常用指令及面向使用者与 AI 的教程",
+   "stars": 1,
+   "language": "C++",
+   "topics": [
+    "chinese",
+    "linux",
+    "mujoco",
+    "robotics",
+    "simulation"
+   ],
+   "created_at": "2026-12-03T05:22:08Z",
+   "pushed_at": "2026-12-03T08:25:41Z"
   },
   {
    "full_name": "Hackatoneros/hoverctl",
@@ -596,117 +662,6 @@
    "pushed_at": "2026-12-04T15:08:54Z"
   },
   {
-   "full_name": "LEOMOTIVE-12363/KitBot-2026",
-   "url": "https://github.com/LEOMOTIVE-12363/KitBot-2026",
-   "description": "FRC 12363 LEOMOTIVE's KitBot 2026: a WPILib Java robot with a differential drivetrain, intake, feeder, and flywheel shooter controlled by an Xbox controller.",
-   "stars": 1,
-   "language": "Java",
-   "topics": [
-    "command-based",
-    "ctre-phoenix6",
-    "differential-drive",
-    "frc",
-    "frc-2026",
-    "java",
-    "kitbot",
-    "robotics",
-    "team-12363",
-    "wpilib"
-   ],
-   "created_at": "2026-12-02T10:52:12Z",
-   "pushed_at": "2026-12-02T12:13:09Z"
-  },
-  {
-   "full_name": "pawarpavankumar/robotics-vla-world-model",
-   "url": "https://github.com/pawarpavankumar/robotics-vla-world-model",
-   "description": "Simulation-based Vision-Language-Action robotics system with predictive world modeling, robotic data collection and performance evaluation.",
-   "stars": 1,
-   "language": "Python",
-   "topics": [
-    "mujoco",
-    "pytorch",
-    "robot-learning",
-    "robotics",
-    "robotics-research",
-    "simulation",
-    "vision-language-action",
-    "world-models"
-   ],
-   "created_at": "2026-12-02T12:59:40Z",
-   "pushed_at": "2026-12-02T18:54:35Z"
-  },
-  {
-   "full_name": "sweetorange5/mujoco-zh-cn",
-   "url": "https://github.com/sweetorange5/mujoco-zh-cn",
-   "description": "MuJoCo 3.9.0 简体中文版 · Linux 便携资源包、机械臂插销示例、常用指令及面向使用者与 AI 的教程",
-   "stars": 1,
-   "language": "C++",
-   "topics": [
-    "chinese",
-    "linux",
-    "mujoco",
-    "robotics",
-    "simulation"
-   ],
-   "created_at": "2026-12-03T05:22:08Z",
-   "pushed_at": "2026-12-03T08:25:41Z"
-  },
-  {
-   "full_name": "Aron0709/franka-pick-place",
-   "url": "https://github.com/Aron0709/franka-pick-place",
-   "description": "Vision-guided pick-and-place with a Franka Panda in MuJoCo: RGB-D perception, damped-least-squares IK, minimum-jerk trajectories, 4-cube stacking",
-   "stars": 1,
-   "language": "Python",
-   "topics": [
-    "computer-vision",
-    "franka-panda",
-    "inverse-kinematics",
-    "manipulation",
-    "mujoco",
-    "pick-and-place",
-    "python",
-    "robotics"
-   ],
-   "created_at": "2026-12-02T07:32:25Z",
-   "pushed_at": "2026-12-03T05:37:08Z"
-  },
-  {
-   "full_name": "LetaoOuyang/ENGINEERING-World-Model-Series",
-   "url": "https://github.com/LetaoOuyang/ENGINEERING-World-Model-Series",
-   "description": "A world model is valuable because it predicts the future. A robot, and a business, are valuable only when they act in the present. Where should prediction meet action? Three studies in English and Chinese, with the desk research behind them.",
-   "stars": 1,
-   "language": null,
-   "topics": [
-    "ai-engineering",
-    "bilingual",
-    "embodied-ai",
-    "engineering",
-    "market-research",
-    "robotics",
-    "vision-language-action",
-    "world-models"
-   ],
-   "created_at": "2026-12-02T10:56:28Z",
-   "pushed_at": "2026-12-02T17:58:43Z"
-  },
-  {
-   "full_name": "ForthgoerGa/ForthgoerGa.github.io",
-   "url": "https://github.com/ForthgoerGa/ForthgoerGa.github.io",
-   "description": "Canonical redirect to Yuhong Chen's personal homepage (https://yuhongchen-leo.github.io)",
-   "stars": 1,
-   "language": "HTML",
-   "topics": [
-    "astro",
-    "embodied-ai",
-    "github-pages",
-    "personal-website",
-    "portfolio",
-    "robotics"
-   ],
-   "created_at": "2026-12-02T04:14:05Z",
-   "pushed_at": "2026-12-02T07:54:54Z"
-  },
-  {
    "full_name": "dijundev/ros2-inspection-mission",
    "url": "https://github.com/dijundev/ros2-inspection-mission",
    "description": "ROS 2 Jazzy 巡检任务执行栈：自定义 Action 契约 / 三道校验 / 终态机 / 串行目标队列 / 低电量回充 / 断点续跑 / Nav2 + Gazebo 仿真",
@@ -743,23 +698,6 @@
    "pushed_at": "2026-12-04T13:40:42Z"
   },
   {
-   "full_name": "jacktan562688/Engineering-Foundations",
-   "url": "https://github.com/jacktan562688/Engineering-Foundations",
-   "description": "重庆大学工程基础个人课程作品集：写字小贱钟、按键调速 LED 与重庆天气数据分析",
-   "stars": 1,
-   "language": "Python",
-   "topics": [
-    "course-portfolio",
-    "data-analysis",
-    "engineering-education",
-    "esp32",
-    "micropython",
-    "robotics"
-   ],
-   "created_at": "2026-12-02T15:10:13Z",
-   "pushed_at": "2026-12-04T15:30:28Z"
-  },
-  {
    "full_name": "S2DS4ks/uav-racing-simulation",
    "url": "https://github.com/S2DS4ks/uav-racing-simulation",
    "description": "UAV waypoint racing simulation with trajectory targets, PD control, wind, and environmental scoring.",
@@ -774,6 +712,21 @@
    ],
    "created_at": "2026-12-04T02:38:21Z",
    "pushed_at": "2026-12-04T02:38:27Z"
+  },
+  {
+   "full_name": "Jingj722/openvla-libero-spatial",
+   "url": "https://github.com/Jingj722/openvla-libero-spatial",
+   "description": "",
+   "stars": 1,
+   "language": null,
+   "topics": [
+    "libero",
+    "lora",
+    "openvla-7b",
+    "robotics"
+   ],
+   "created_at": "2026-12-05T07:37:02Z",
+   "pushed_at": "2026-12-05T07:58:51Z"
   },
   {
    "full_name": "jackgong666/embodied-ai-radar",
@@ -792,70 +745,77 @@
     "vla"
    ],
    "created_at": "2026-12-04T13:05:30Z",
-   "pushed_at": "2026-12-04T13:06:14Z"
+   "pushed_at": "2026-12-05T09:09:35Z"
   },
   {
-   "full_name": "AiTechMrDiwakar/AiTechMrDiwakar",
-   "url": "https://github.com/AiTechMrDiwakar/AiTechMrDiwakar",
-   "description": "Personal Developer Portfolio Showcasing My Work in Artificial Intelligence, Machine Learning ,Data Analytics, Python, Robotics, Software Development  and  Open Source Innovation ",
+   "full_name": "foursheepliu/Beni-E-ear",
+   "url": "https://github.com/foursheepliu/Beni-E-ear",
+   "description": "Wireless FOC-driven, acoustic-sensing motorized ears for Mondo Robotics Beni (ESP32-S3 + DRV8311 + MT6701 + INMP441, dual PCB editions, Beni orange 3D shell & interactive exploded viewer)",
    "stars": 1,
    "language": null,
    "topics": [
-    "artificial-intelligence",
-    "automation",
-    "data-analytics",
-    "developer-portfolio",
-    "developer-tools",
-    "generative-ai",
-    "github-profile",
-    "internet-of-things",
-    "machine-learning",
-    "open-source",
-    "power-bi",
+    "beni",
+    "drv8311",
+    "esp32-s3",
+    "foc",
+    "open-source-hardware",
+    "robotics"
+   ],
+   "created_at": "2026-12-04T22:03:21Z",
+   "pushed_at": "2026-12-04T22:16:43Z"
+  },
+  {
+   "full_name": "DuhItzAniket/TwinForge",
+   "url": "https://github.com/DuhItzAniket/TwinForge",
+   "description": "Robotics digital twin studio: firmware-faithful MuJoCo simulation of an 18-servo hexapod, with actuator, power & thermal models, 16 simulated sensors, 7 worlds, gamepad control and a Windows app.",
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "arduino",
+    "digital-twin",
+    "embedded-systems",
+    "gamepad",
+    "hexapod",
+    "inverse-kinematics",
+    "legged-robots",
+    "mujoco",
+    "physics-simulation",
+    "pid-control",
+    "pygame",
     "python",
     "robotics",
-    "software-development",
-    "sql",
-    "web-development"
-   ],
-   "created_at": "2026-12-02T12:31:36Z",
-   "pushed_at": "2026-12-04T14:07:40Z"
-  },
-  {
-   "full_name": "adaptive-vla-reasoning/adaptive-vla-reasoning",
-   "url": "https://github.com/adaptive-vla-reasoning/adaptive-vla-reasoning",
-   "description": "AWARE: Think Less, Act Better - Adaptive Reasoning for Vision-Language-Action Models",
-   "stars": 1,
-   "language": "Python",
-   "topics": [
-    "chain-of-thought",
-    "embodied-reasoning",
-    "libero",
-    "openvla",
-    "robotics",
-    "vision-language-action"
-   ],
-   "created_at": "2026-12-03T20:35:05Z",
-   "pushed_at": "2026-12-04T10:47:13Z"
-  },
-  {
-   "full_name": "banana-peels-nonano/classic2gz",
-   "url": "https://github.com/banana-peels-nonano/classic2gz",
-   "description": "Scan and migrate ROS 2 simulation packages from Gazebo Classic to the new Gazebo",
-   "stars": 1,
-   "language": "Python",
-   "topics": [
-    "gazebo",
-    "gazebo-classic",
-    "gz-sim",
-    "migration",
-    "robotics",
-    "ros2",
+    "sensor-simulation",
     "simulation",
-    "urdf"
+    "thermal-modeling",
+    "windows-app"
    ],
-   "created_at": "2026-12-02T11:06:09Z",
-   "pushed_at": "2026-12-04T17:43:50Z"
+   "created_at": "2026-12-04T13:19:09Z",
+   "pushed_at": "2026-12-04T13:53:13Z"
+  },
+  {
+   "full_name": "2022011130/surgical-tool-recognition-grasping",
+   "url": "https://github.com/2022011130/surgical-tool-recognition-grasping",
+   "description": "基于 UR5 + Robotiq 的手术器械（手术刀/止血钳/组织镊）识别与抓取系统：PyBullet 仿真主链路 + AgileX PiPER 真机迁移，覆盖 RGB-D 感知、抓取参数推理、运动执行与安全验收。",
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "computer-vision",
+    "deep-learning",
+    "grasping",
+    "imitation-learning",
+    "piper",
+    "pybullet",
+    "python",
+    "realsense",
+    "robotic-manipulation",
+    "robotics",
+    "robotiq",
+    "surgical-instruments",
+    "surgical-robotics",
+    "ur5"
+   ],
+   "created_at": "2026-12-04T13:31:16Z",
+   "pushed_at": "2026-12-05T15:31:12Z"
   },
   {
    "full_name": "S2DS4ks/aerial-manipulator-design",
@@ -875,58 +835,35 @@
    "pushed_at": "2026-12-04T02:34:54Z"
   },
   {
-   "full_name": "Learnsonme/AI-Gardener",
-   "url": "https://github.com/Learnsonme/AI-Gardener",
-   "description": "A low-cost robot that finds a plant, drives to it, takes a photo and checks if it is healthy, wilted or yellowing, using a CNN written from scratch in NumPy on a Raspberry Pi. Built on an upcycled RC car. Includes a full build manual.",
+   "full_name": "xstly9420/eng-paper-skills",
+   "url": "https://github.com/xstly9420/eng-paper-skills",
+   "description": "Domain-tailored Agent Skills (EN + ZH) for robotics, control, active suspension, and terramechanics academic paper writing and automated manuscript auditing.",
    "stars": 1,
    "language": "Python",
    "topics": [
-    "agriculture",
-    "cnn",
-    "computer-vision",
-    "diy",
-    "from-scratch",
-    "neural-network",
-    "numpy",
-    "opencv",
-    "plant-health",
-    "raspberry-pi",
-    "robotics",
-    "upcycling"
+    "academic-writing",
+    "agent-skills",
+    "claude-code",
+    "latex",
+    "robotics"
    ],
-   "created_at": "2026-12-02T11:08:44Z",
-   "pushed_at": "2026-12-03T05:28:54Z"
+   "created_at": "2026-12-04T06:54:05Z",
+   "pushed_at": "2026-12-05T08:50:55Z"
   },
   {
-   "full_name": "Camemake/CameVision-EGO-Camera",
-   "url": "https://github.com/Camemake/CameVision-EGO-Camera",
-   "description": "CameVision EGO (CV-EGO01-OS) - dual global-shutter AI stereo camera. Open demo software from Camemake.",
+   "full_name": "epishelf/epishelf",
+   "url": "https://github.com/epishelf/epishelf",
+   "description": "Robot datasets, one episode interface: demonstrations as episodes of typed streams for your trainer",
    "stars": 1,
    "language": "Python",
    "topics": [
-    "ai-camera",
-    "ams-osram-mira220",
-    "computer-vision",
-    "depth-camera",
-    "egocentric-vision",
-    "embedded-vision",
-    "global-shutter",
-    "imu",
-    "kaimou",
-    "mipi-csi-2",
-    "omnivision-og02c10",
-    "omnivision-ox05b1s",
-    "onsemi-ar0235",
-    "open-source",
-    "robotics",
-    "rockchip-rv1126",
-    "slam",
-    "smartsens-sc233hgs",
-    "stereo-camera",
-    "visual-inertial-odometry"
+    "datasets",
+    "imitation-learning",
+    "robot-learning",
+    "robotics"
    ],
-   "created_at": "2026-12-02T01:18:37Z",
-   "pushed_at": "2026-12-02T04:50:03Z"
+   "created_at": "2026-12-05T06:44:54Z",
+   "pushed_at": "2026-12-05T16:10:00Z"
   },
   {
    "full_name": "mahadsultanchaudhary/NAVTRACE",
@@ -945,64 +882,6 @@
    ],
    "created_at": "2026-12-04T07:17:37Z",
    "pushed_at": "2026-12-04T15:15:28Z"
-  },
-  {
-   "full_name": "JerryPlain/DeepUS-Sim",
-   "url": "https://github.com/JerryPlain/DeepUS-Sim",
-   "description": "Robotic ultrasound simulation from CBCT, calibrated against real robot sweeps: LC2 registration, physics + learned renderers, Genesis physics, free organ labels.",
-   "stars": 1,
-   "language": "Python",
-   "topics": [
-    "cbct",
-    "genesis",
-    "image-registration",
-    "medical-imaging",
-    "pytorch",
-    "robotics",
-    "simulation",
-    "ultrasound"
-   ],
-   "created_at": "2026-12-02T11:24:04Z",
-   "pushed_at": "2026-12-04T17:10:39Z"
-  },
-  {
-   "full_name": "JackyLeo0925/on-device-vlm-nav",
-   "url": "https://github.com/JackyLeo0925/on-device-vlm-nav",
-   "description": "On-device VLM embodied navigation with a sensor-grounded harness and 7B-to-3B LoRA trajectory distillation in Habitat-Sim.",
-   "stars": 1,
-   "language": "Python",
-   "topics": [
-    "embodied-ai",
-    "habitat-sim",
-    "lora",
-    "qwen2-5-vl",
-    "qwen2-5-vl-7b",
-    "vision-language-models",
-    "visual-navigation"
-   ],
-   "created_at": "2026-12-02T06:44:12Z",
-   "pushed_at": "2026-12-04T09:56:20Z"
-  },
-  {
-   "full_name": "xiaoxu819/Awesome-Audio-Visual-Navigation",
-   "url": "https://github.com/xiaoxu819/Awesome-Audio-Visual-Navigation",
-   "description": "A curated, reproducible bilingual (EN/ZH) literature corpus, normalized BibTeX, open-source code & dataset index (G01-G62), structured evidence base, and paper archive (297 papers, 1997-2026) for Embodied Audio-Visual Navigation (AVN).",
-   "stars": 1,
-   "language": "HTML",
-   "topics": [
-    "audio-visual-navigation",
-    "awesome-list",
-    "bibtex",
-    "embodied-ai",
-    "multimodal-navigation",
-    "robot-audition",
-    "soundspaces",
-    "spatial-audio",
-    "survey-resources",
-    "vision-and-language-navigation"
-   ],
-   "created_at": "2026-12-02T13:28:13Z",
-   "pushed_at": "2026-12-04T03:12:03Z"
   },
   {
    "full_name": "FlappyBob/ImagiDex",
@@ -1031,26 +910,21 @@
    "pushed_at": "2026-12-03T22:42:00Z"
   },
   {
-   "full_name": "EriciusX/MilliCap",
-   "url": "https://github.com/EriciusX/MilliCap",
-   "description": "Millisecond-synchronized keyboard, mouse and screen recording on Windows",
+   "full_name": "MaliBalavi/DriftingAgent",
+   "url": "https://github.com/MaliBalavi/DriftingAgent",
+   "description": "",
    "stars": 1,
    "language": "Python",
    "topics": [
-    "behavior-cloning",
-    "computer-use",
-    "data-collection",
-    "game-ai",
-    "gui-agent",
+    "genetic-algorithm",
     "imitation-learning",
-    "python",
-    "screen-capture",
-    "screen-recording",
-    "windows",
-    "world-models"
+    "javascript",
+    "reinforcement-learning",
+    "self-driving-car",
+    "simulation"
    ],
-   "created_at": "2026-12-04T09:53:25Z",
-   "pushed_at": "2026-12-04T14:34:41Z"
+   "created_at": "2026-12-04T02:43:55Z",
+   "pushed_at": "2026-12-05T22:17:43Z"
   },
   {
    "full_name": "JerryPlain/SoftTwinBench",
@@ -1068,42 +942,6 @@
    ],
    "created_at": "2026-12-03T16:03:25Z",
    "pushed_at": "2026-12-04T17:14:09Z"
-  },
-  {
-   "full_name": "Open-X-Humanoid/Pelican-Sim2.0",
-   "url": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
-   "description": "Code for paper: Pelican-Sim 2.0",
-   "stars": 1,
-   "language": null,
-   "topics": [
-    "world-model",
-    "world-modeling",
-    "world-models"
-   ],
-   "created_at": "2026-12-02T00:21:10Z",
-   "pushed_at": "2026-12-02T00:21:13Z"
-  },
-  {
-   "full_name": "krfenz/nexus",
-   "url": "https://github.com/krfenz/nexus",
-   "description": "Stateful agent architecture with a verified causal-recurrence contract. Mamba-2 / RWKV-7 / xLSTM backbones, Titans-style neural memory, JEPA world model, liquid dynamics, hyperdimensional computing.",
-   "stars": 1,
-   "language": "Python",
-   "topics": [
-    "hyperdimensional-computing",
-    "jepa",
-    "liquid-neural-networks",
-    "mamba",
-    "pytorch",
-    "reinforcement-learning",
-    "research",
-    "rwkv",
-    "state-space-model",
-    "world-model",
-    "xlstm"
-   ],
-   "created_at": "2026-12-02T13:48:54Z",
-   "pushed_at": "2026-12-02T13:49:35Z"
   },
   {
    "full_name": "kinoward/world-model-imagegen-research",
@@ -1137,25 +975,22 @@
    "pushed_at": "2026-12-03T11:16:56Z"
   },
   {
-   "full_name": "kbgkbg/street-real2sim",
-   "url": "https://github.com/kbgkbg/street-real2sim",
-   "description": "street-real2sim: 우리동네를 디지털 트윈으로",
+   "full_name": "murmurspace/murmur",
+   "url": "https://github.com/murmurspace/murmur",
+   "description": "Murmur (SPATIAL INTELLIGENCE) — Rust-first research stack for a small spatial-reasoning LM: Lean 4 proofs (0 sorry), Burn/CubeCL kernels, and a verify-math gate.",
    "stars": 1,
-   "language": "Python",
+   "language": "Rust",
    "topics": [
-    "3dgrut",
-    "digital-twin",
-    "gaussian-splatting",
-    "glim",
-    "isaac-sim",
-    "lidar",
-    "livox",
-    "real2sim",
-    "ros2",
-    "slam"
+    "formal-verification",
+    "gdn2",
+    "language-model",
+    "lean4",
+    "murmur",
+    "rust",
+    "spatial-intelligence"
    ],
-   "created_at": "2026-12-02T15:53:40Z",
-   "pushed_at": "2026-12-03T14:19:09Z"
+   "created_at": "2026-12-04T17:53:52Z",
+   "pushed_at": "2026-12-04T23:34:18Z"
   },
   {
    "full_name": "chaojibai/gewu-song-capital",
@@ -1181,34 +1016,22 @@
    "pushed_at": "2026-12-04T05:47:36Z"
   },
   {
-   "full_name": "KevorkSulahian/behavior-vla-from-first-principles",
-   "url": "https://github.com/KevorkSulahian/behavior-vla-from-first-principles",
-   "description": "An executable, provenance-first book on vision-language-action robot policies: first principles, a reproduction of the 2025 BEHAVIOR Challenge winner, and LIBERO experiments",
+   "full_name": "s4meer-dev/2D-3D",
+   "url": "https://github.com/s4meer-dev/2D-3D",
+   "description": "Intelligent Room Capture (Part 1): Android/iOS capture app with on-device frame selection, live segmentation and resumable upload",
    "stars": 1,
-   "language": "Jupyter Notebook",
-   "topics": [],
-   "created_at": "2026-12-02T10:42:25Z",
-   "pushed_at": "2026-12-04T22:51:45Z"
-  },
-  {
-   "full_name": "mll-lab-nu/embodied-olympics",
-   "url": "https://github.com/mll-lab-nu/embodied-olympics",
-   "description": "Embodied Olympics: benchmarking agentic robots in real-time competition",
-   "stars": 1,
-   "language": "Python",
-   "topics": [],
-   "created_at": "2026-12-04T14:22:25Z",
-   "pushed_at": "2026-12-04T17:29:44Z"
-  },
-  {
-   "full_name": "anandprivate06/proving-ground",
-   "url": "https://github.com/anandprivate06/proving-ground",
-   "description": "Reproducible evaluation harness for agentic and embodied AI: run an agent against versioned suites, get a signed Scorecard",
-   "stars": 1,
-   "language": "Python",
-   "topics": [],
-   "created_at": "2026-12-02T07:21:51Z",
-   "pushed_at": "2026-12-04T18:52:43Z"
+   "language": "Kotlin",
+   "topics": [
+    "3d-reconstruction",
+    "android",
+    "arcore",
+    "computer-vision",
+    "jetpack-compose",
+    "kotlin",
+    "photogrammetry"
+   ],
+   "created_at": "2026-12-04T04:47:56Z",
+   "pushed_at": "2026-12-05T09:35:00Z"
   },
   {
    "full_name": "saigyujikingyo-png/galatea-research",
@@ -1241,6 +1064,16 @@
    "pushed_at": "2026-12-03T18:17:04Z"
   },
   {
+   "full_name": "aakashg11/Robot-Manipulation-with-ACT",
+   "url": "https://github.com/aakashg11/Robot-Manipulation-with-ACT",
+   "description": "Trained an Action Chunking Transformer (ACT) policy on expert demonstrations in the ALOHA MuJoCo simulator and used LIBERO for language-conditioned manipulation.",
+   "stars": 1,
+   "language": "Python",
+   "topics": [],
+   "created_at": "2026-12-04T20:59:03Z",
+   "pushed_at": "2026-12-05T20:02:42Z"
+  },
+  {
    "full_name": "Minghaoliu-1/DemoPrior",
    "url": "https://github.com/Minghaoliu-1/DemoPrior",
    "description": "Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks",
@@ -1249,6 +1082,16 @@
    "topics": [],
    "created_at": "2026-12-04T05:24:01Z",
    "pushed_at": "2026-12-04T05:24:58Z"
+  },
+  {
+   "full_name": "RIP4KOBE/SteeringRSI",
+   "url": "https://github.com/RIP4KOBE/SteeringRSI",
+   "description": "SteeringRSI: Self-Improving Steering for Persistent Deployment of Generalist Robot Policies — project website",
+   "stars": 1,
+   "language": "HTML",
+   "topics": [],
+   "created_at": "2026-12-05T06:03:15Z",
+   "pushed_at": "2026-12-05T15:09:57Z"
   },
   {
    "full_name": "Xuerui-Wang-oss/ARCPO",
@@ -1261,6 +1104,36 @@
    "pushed_at": "2026-12-03T21:46:55Z"
   },
   {
+   "full_name": "VivekChandra1324/roco-brick-assembly",
+   "url": "https://github.com/VivekChandra1324/roco-brick-assembly",
+   "description": "A learned ACT policy that builds LEGO structures with a dual-arm robot in Isaac Sim (RoCo Challenge @ IROS 2026)",
+   "stars": 1,
+   "language": "Python",
+   "topics": [],
+   "created_at": "2026-12-03T04:07:32Z",
+   "pushed_at": "2026-12-05T21:34:36Z"
+  },
+  {
+   "full_name": "namknnguyen/platos-key-robotics",
+   "url": "https://github.com/namknnguyen/platos-key-robotics",
+   "description": "Plato's Key for robotics: reusable cross-embodiment world-model keys (Alloy x OpenAI Physical AI Hackathon)",
+   "stars": 1,
+   "language": "HTML",
+   "topics": [],
+   "created_at": "2026-12-05T01:24:48Z",
+   "pushed_at": "2026-12-05T06:12:02Z"
+  },
+  {
+   "full_name": "wudongming97/NextWAM",
+   "url": "https://github.com/wudongming97/NextWAM",
+   "description": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
+   "stars": 1,
+   "language": "Python",
+   "topics": [],
+   "created_at": "2026-12-04T06:59:20Z",
+   "pushed_at": "2026-12-04T16:37:06Z"
+  },
+  {
    "full_name": "super0hunter0ggbond/slam_car",
    "url": "https://github.com/super0hunter0ggbond/slam_car",
    "description": "ros2小车，实现了基本的建图导航功能",
@@ -1269,16 +1142,6 @@
    "topics": [],
    "created_at": "2026-12-03T04:30:27Z",
    "pushed_at": "2026-12-03T04:30:54Z"
-  },
-  {
-   "full_name": "howadX/SLAM-system",
-   "url": "https://github.com/howadX/SLAM-system",
-   "description": "",
-   "stars": 1,
-   "language": "C++",
-   "topics": [],
-   "created_at": "2026-12-02T21:55:11Z",
-   "pushed_at": "2026-12-03T18:08:54Z"
   },
   {
    "full_name": "MachinePerceptionLab/FlowPlanar-SLAM",
@@ -1291,14 +1154,14 @@
    "pushed_at": "2026-12-03T20:14:14Z"
   },
   {
-   "full_name": "iit-DLSLab/CR-GS-SLAM",
-   "url": "https://github.com/iit-DLSLab/CR-GS-SLAM",
+   "full_name": "pandoyo30/Undangan-pernikahan-Slamet-Pandoyo",
+   "url": "https://github.com/pandoyo30/Undangan-pernikahan-Slamet-Pandoyo",
    "description": "",
    "stars": 1,
-   "language": null,
+   "language": "HTML",
    "topics": [],
-   "created_at": "2026-12-03T16:05:03Z",
-   "pushed_at": "2026-12-04T11:17:22Z"
+   "created_at": "2026-12-05T06:03:06Z",
+   "pushed_at": "2026-12-05T17:41:29Z"
   },
   {
    "full_name": "GinoDaza/slam-masters-snes-disasm",
@@ -1315,24 +1178,14 @@
    "pushed_at": "2026-12-03T16:42:02Z"
   },
   {
-   "full_name": "Li-Guohui107/embodied-ai-multisensor-slam-navigation",
-   "url": "https://github.com/Li-Guohui107/embodied-ai-multisensor-slam-navigation",
-   "description": "二维多传感器融合导航仿真：激光建图、EKF 地标定位、A* 与 DWA，附可操作的本地导航台。",
+   "full_name": "hu-minghao/TigerCub_VSLAM",
+   "url": "https://github.com/hu-minghao/TigerCub_VSLAM",
+   "description": "基于传统多视图几何方法构建的双目视觉 SLAM 系统",
    "stars": 1,
-   "language": "Python",
+   "language": "C++",
    "topics": [],
-   "created_at": "2026-12-02T05:51:46Z",
-   "pushed_at": "2026-12-02T05:53:42Z"
-  },
-  {
-   "full_name": "Lian-Hu-Agent/p3c-extended-arch",
-   "url": "https://github.com/Lian-Hu-Agent/p3c-extended-arch",
-   "description": "Arch Linux PKGBUILD for p3cExtended: Pimax Crystal on Monado (p3c_p3c Rust driver) + Basalt SLAM + Envision",
-   "stars": 1,
-   "language": "Shell",
-   "topics": [],
-   "created_at": "2026-12-02T11:19:28Z",
-   "pushed_at": "2026-12-04T22:16:27Z"
+   "created_at": "2026-12-05T07:36:28Z",
+   "pushed_at": "2026-12-05T10:29:32Z"
   },
   {
    "full_name": "camillerobin/gct2-recomp-android",
@@ -1345,16 +1198,6 @@
    "pushed_at": "2026-12-03T19:56:39Z"
   },
   {
-   "full_name": "ali-berrehali/radarmapper",
-   "url": "https://github.com/ali-berrehali/radarmapper",
-   "description": "RadarMapper: 2D LiDAR SLAM on the ESP32-S3 + LD19 + RD-03D rig — persistent occupancy grid, radar target IDs, alert zones, map save/load, loop closure.",
-   "stars": 1,
-   "language": "Python",
-   "topics": [],
-   "created_at": "2026-12-02T17:33:50Z",
-   "pushed_at": "2026-12-02T18:22:22Z"
-  },
-  {
    "full_name": "vedsom/G1_Autonomous_Navigation_With_Obstacles_Detection",
    "url": "https://github.com/vedsom/G1_Autonomous_Navigation_With_Obstacles_Detection",
    "description": "Autonomous indoor navigation for the Unitree G1 EDU humanoid: Unitree SLAM localization, Nav2 path planning, LiDAR + depth-camera obstacle detection with speed-aware stopping, people tracking, and a live 3D browser dashboard. ROS 2 Foxy, no changes to the robot's own software.",
@@ -1365,37 +1208,198 @@
    "pushed_at": "2026-12-03T09:29:11Z"
   },
   {
-   "full_name": "mohammadsadek8195-pixel/delibot-navigation",
-   "url": "https://github.com/mohammadsadek8195-pixel/delibot-navigation",
-   "description": "Python grid navigation prototype with A* planning, obstacles and saved waypoints.",
+   "full_name": "PhysicalFleet/robot_policybench",
+   "url": "https://github.com/PhysicalFleet/robot_policybench",
+   "description": "How fast does a LeRobot policy (ACT, Diffusion, SmolVLA, pi0) run on your machine, and can it keep up with your robot's control rate?",
    "stars": 0,
    "language": "Python",
    "topics": [
-    "astar",
-    "path-planning",
-    "python",
+    "benchmark",
+    "inference",
+    "lerobot",
+    "pytorch",
     "robotics",
-    "tkinter"
+    "smolvla",
+    "vla"
    ],
-   "created_at": "2026-12-02T16:18:29Z",
-   "pushed_at": "2026-12-02T16:52:24Z"
+   "created_at": "2026-12-03T18:23:35Z",
+   "pushed_at": "2026-12-03T18:26:15Z"
   },
   {
-   "full_name": "shubham0704/c-phast",
-   "url": "https://github.com/shubham0704/c-phast",
-   "description": "C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer",
+   "full_name": "nicedreamzapp/remote-dispensary",
+   "url": "https://github.com/nicedreamzapp/remote-dispensary",
+   "description": "A licensed dispensary that runs with nobody on site: live video ID intake into an interlocked vestibule, then a glass showroom where a robot arm picks from 70+ visible products. Cash or crypto, one-way chute, one remote specialist covering several stores. Open concept with a visual brief and PDF.",
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "cannabis",
+    "dispensary",
+    "kiosk",
+    "open-hardware",
+    "retail-automation",
+    "robotics",
+    "unattended-retail",
+    "vending-machine"
+   ],
+   "created_at": "2026-12-05T02:10:16Z",
+   "pushed_at": "2026-12-05T02:13:26Z"
+  },
+  {
+   "full_name": "patelshubham099/quadruped-locomotion-lab",
+   "url": "https://github.com/patelshubham099/quadruped-locomotion-lab",
+   "description": "12-DOF quadruped robot dog in MuJoCo: convex MPC, Raibert footholds, Kalman-filter estimation, A* navigation, actuator sizing and full engineering calculations, with a three.js dashboard",
    "stars": 0,
    "language": "Python",
    "topics": [
-    "physics-informed-ml",
-    "port-hamiltonian",
-    "pytorch",
+    "kalman-filter",
+    "legged-robots",
+    "locomotion",
+    "model-predictive-control",
+    "mujoco",
+    "path-planning",
+    "python",
     "quadruped",
+    "robot-dog",
     "robotics",
-    "world-models"
+    "simulation",
+    "threejs"
    ],
-   "created_at": "2026-12-02T18:31:08Z",
-   "pushed_at": "2026-12-02T18:31:22Z"
+   "created_at": "2026-12-05T14:08:33Z",
+   "pushed_at": "2026-12-05T15:43:15Z"
+  },
+  {
+   "full_name": "yanggoumao2/robot-dobot-nova2_dual_chem",
+   "url": "https://github.com/yanggoumao2/robot-dobot-nova2_dual_chem",
+   "description": "Robonix deployment of a dual Dobot Nova2 chemistry bench: bottle handoff pour, beaker pour, dropper titration and stirring as Robonix skills.",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "dobot",
+    "robonix",
+    "robotics"
+   ],
+   "created_at": "2026-12-04T04:37:26Z",
+   "pushed_at": "2026-12-04T06:42:17Z"
+  },
+  {
+   "full_name": "neil-robot/neil-mcp",
+   "url": "https://github.com/neil-robot/neil-mcp",
+   "description": "MCP server that lets an LLM agent such as Claude drive Neil, a low-cost mobile manipulator built with LEGO® SPIKE™ Prime elements",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "llm-agent",
+    "mcp",
+    "mobile-manipulator",
+    "physical-ai",
+    "robotics"
+   ],
+   "created_at": "2026-12-04T11:19:28Z",
+   "pushed_at": "2026-12-04T11:19:37Z"
+  },
+  {
+   "full_name": "cainstudio/cain-42-a75-008-robotics-release-gate-review",
+   "url": "https://github.com/cainstudio/cain-42-a75-008-robotics-release-gate-review",
+   "description": "CAIN-42 Agentic-75 product — Robot programming through agent teams. Signed sample, published rules, offline verifier.",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "agentic-ai",
+    "ai-governance",
+    "cain-42",
+    "evidence",
+    "gate",
+    "offline-verifier",
+    "product",
+    "release",
+    "robotics",
+    "verifiable"
+   ],
+   "created_at": "2026-12-04T11:21:44Z",
+   "pushed_at": "2026-12-04T22:23:42Z"
+  },
+  {
+   "full_name": "zarooob/Desk-Buddy",
+   "url": "https://github.com/zarooob/Desk-Buddy",
+   "description": "An Arduino desk companion with an animated face that reacts to you, using an LCD and an ultrasonic sensor",
+   "stars": 0,
+   "language": "C++",
+   "topics": [
+    "arduino",
+    "lcd",
+    "robotics",
+    "ultrasonic-sensor"
+   ],
+   "created_at": "2026-12-05T10:59:29Z",
+   "pushed_at": "2026-12-05T13:16:01Z"
+  },
+  {
+   "full_name": "Aron0709/robot-imitation-learning",
+   "url": "https://github.com/Aron0709/robot-imitation-learning",
+   "description": "Imitation learning under perturbations in MuJoCo: behaviour cloning vs recovery-data augmentation vs DAgger on a Franka Panda pick-and-place",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "behavior-cloning",
+    "dagger",
+    "franka-panda",
+    "imitation-learning",
+    "mujoco",
+    "pytorch",
+    "robotics"
+   ],
+   "created_at": "2026-12-03T04:20:52Z",
+   "pushed_at": "2026-12-05T07:21:01Z"
+  },
+  {
+   "full_name": "Huguescy9/MorseN-Chess_SAE501",
+   "url": "https://github.com/Huguescy9/MorseN-Chess_SAE501",
+   "description": "Bras robotisé (Dobot Magician) qui joue aux échecs à partir de coups tapés en morse — serveur Python + interface web",
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "arduino",
+    "chess",
+    "morse-code",
+    "robotics",
+    "threejs",
+    "web-serial"
+   ],
+   "created_at": "2026-12-04T12:42:13Z",
+   "pushed_at": "2026-12-05T08:21:23Z"
+  },
+  {
+   "full_name": "supengufo/supengufo.github.io",
+   "url": "https://github.com/supengufo/supengufo.github.io",
+   "description": "Personal site and technical notes on spatial AI, SLAM, and embodied perception",
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "autonomous-driving",
+    "computer-vision",
+    "embodied-ai",
+    "robotics",
+    "slam"
+   ],
+   "created_at": "2026-12-04T12:39:55Z",
+   "pushed_at": "2026-12-05T17:15:07Z"
+  },
+  {
+   "full_name": "JinMoriDann/StardewRobotics",
+   "url": "https://github.com/JinMoriDann/StardewRobotics",
+   "description": "Build. Customize. Automate. Experimental FarmBot companions for Stardew Valley — cargo, shipping and villager gifts.",
+   "stars": 0,
+   "language": "C#",
+   "topics": [
+    "csharp",
+    "experimental",
+    "robotics",
+    "smapi",
+    "stardew-valley",
+    "stardew-valley-mod"
+   ],
+   "created_at": "2026-12-04T17:52:17Z",
+   "pushed_at": "2026-12-05T17:30:35Z"
   },
   {
    "full_name": "pth6254/differential-drive-slam-robot",
@@ -1471,140 +1475,46 @@
    "pushed_at": "2026-12-04T13:35:14Z"
   },
   {
-   "full_name": "PhysicalFleet/robot_policybench",
-   "url": "https://github.com/PhysicalFleet/robot_policybench",
-   "description": "How fast does a LeRobot policy (ACT, Diffusion, SmolVLA, pi0) run on your machine, and can it keep up with your robot's control rate?",
+   "full_name": "hiraambreen-eng/robotic-gripper-kinematics-force-control",
+   "url": "https://github.com/hiraambreen-eng/robotic-gripper-kinematics-force-control",
+   "description": "Lightweight parallel-jaw robotic gripper design, rack-and-pinion kinematics, actuator torque estimation, compliant contact simulation, force-limited control and interactive Python visualization.",
    "stars": 0,
    "language": "Python",
    "topics": [
-    "benchmark",
-    "inference",
-    "lerobot",
-    "pytorch",
-    "robotics",
-    "smolvla",
-    "vla"
-   ],
-   "created_at": "2026-12-03T18:23:35Z",
-   "pushed_at": "2026-12-03T18:26:15Z"
-  },
-  {
-   "full_name": "laebasayed/technoseason-2021",
-   "url": "https://github.com/laebasayed/technoseason-2021",
-   "description": "IvLabs TechnoSeason 2021 recruitment assignment — Python, digital logic, ROS 1 Noetic and Fusion 360 (2021)",
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "digital-logic",
-    "fusion360",
-    "ivlabs",
+    "contact-dynamics",
+    "control-systems",
+    "force-control",
+    "kinematics",
+    "mechanical-design",
+    "mechatronics",
     "python",
+    "rack-and-pinion",
+    "robotic-gripper",
     "robotics",
-    "ros",
-    "ros-noetic",
-    "ros1",
-    "technoseason",
-    "vnit"
+    "simulation",
+    "tkinter"
    ],
-   "created_at": "2026-12-02T19:34:59Z",
-   "pushed_at": "2026-12-02T20:21:40Z"
+   "created_at": "2026-12-05T02:20:08Z",
+   "pushed_at": "2026-12-05T02:20:21Z"
   },
   {
-   "full_name": "mohammadsadek8195-pixel/robot-odometry-ros2",
-   "url": "https://github.com/mohammadsadek8195-pixel/robot-odometry-ros2",
-   "description": "ROS 2 planar odometry and trajectory error analysis against a GPS reference.",
-   "stars": 0,
-   "language": "C++",
-   "topics": [
-    "cpp",
-    "odometry",
-    "robotics",
-    "ros2",
-    "rviz"
-   ],
-   "created_at": "2026-12-02T16:50:56Z",
-   "pushed_at": "2026-12-02T16:52:25Z"
-  },
-  {
-   "full_name": "yanggoumao2/robot-dobot-nova2_dual_chem",
-   "url": "https://github.com/yanggoumao2/robot-dobot-nova2_dual_chem",
-   "description": "Robonix deployment of a dual Dobot Nova2 chemistry bench: bottle handoff pour, beaker pour, dropper titration and stirring as Robonix skills.",
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "dobot",
-    "robonix",
-    "robotics"
-   ],
-   "created_at": "2026-12-04T04:37:26Z",
-   "pushed_at": "2026-12-04T06:42:17Z"
-  },
-  {
-   "full_name": "Aron0709/robot-imitation-learning",
-   "url": "https://github.com/Aron0709/robot-imitation-learning",
-   "description": "Imitation learning under perturbations in MuJoCo: behaviour cloning vs recovery-data augmentation vs DAgger on a Franka Panda pick-and-place",
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "behavior-cloning",
-    "dagger",
-    "franka-panda",
-    "imitation-learning",
-    "mujoco",
-    "pytorch",
-    "robotics"
-   ],
-   "created_at": "2026-12-03T04:20:52Z",
-   "pushed_at": "2026-12-04T06:13:45Z"
-  },
-  {
-   "full_name": "neil-robot/neil-mcp",
-   "url": "https://github.com/neil-robot/neil-mcp",
-   "description": "MCP server that lets an LLM agent such as Claude drive Neil, a low-cost mobile manipulator built with LEGO® SPIKE™ Prime elements",
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "llm-agent",
-    "mcp",
-    "mobile-manipulator",
-    "physical-ai",
-    "robotics"
-   ],
-   "created_at": "2026-12-04T11:19:28Z",
-   "pushed_at": "2026-12-04T11:19:37Z"
-  },
-  {
-   "full_name": "Huguescy9/MorseN-Chess_SAE501",
-   "url": "https://github.com/Huguescy9/MorseN-Chess_SAE501",
-   "description": "Bras robotisé 6 servos qui joue aux échecs et traduit les coups en morse — interface web (Web Serial, vue 3D three.js) + Arduino",
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": [
-    "arduino",
-    "chess",
-    "morse-code",
-    "robotics",
-    "threejs",
-    "web-serial"
-   ],
-   "created_at": "2026-12-04T12:42:13Z",
-   "pushed_at": "2026-12-04T12:42:22Z"
-  },
-  {
-   "full_name": "supengufo/supengufo.github.io",
-   "url": "https://github.com/supengufo/supengufo.github.io",
-   "description": "Personal site and technical notes on spatial AI, SLAM, and embodied perception",
+   "full_name": "labrinyang/so101-d405-seeedfit-gripper",
+   "url": "https://github.com/labrinyang/so101-d405-seeedfit-gripper",
+   "description": "SO-101 gripper fixed jaw with Intel RealSense D405 mount and Seeed-style servo-pocket clearance. STEP/STL, print-ready.",
    "stars": 0,
    "language": null,
    "topics": [
-    "autonomous-driving",
-    "computer-vision",
-    "embodied-ai",
+    "3d-printing",
+    "d405",
+    "gripper",
+    "lerobot",
+    "realsense",
     "robotics",
-    "slam"
+    "so-101",
+    "so-arm100"
    ],
-   "created_at": "2026-12-04T12:39:55Z",
-   "pushed_at": "2026-12-04T12:41:04Z"
+   "created_at": "2026-12-05T15:13:43Z",
+   "pushed_at": "2026-12-05T15:14:39Z"
   },
   {
    "full_name": "hcy17h/embodied-ai-knowledge-base",
@@ -1642,7 +1552,7 @@
     "unitree-go2"
    ],
    "created_at": "2026-12-03T15:04:21Z",
-   "pushed_at": "2026-12-03T15:12:24Z"
+   "pushed_at": "2026-12-05T15:47:27Z"
   },
   {
    "full_name": "PatekHan228/interactive-3d-manipulation-survey",
@@ -1662,21 +1572,75 @@
    "pushed_at": "2026-12-03T13:45:22Z"
   },
   {
-   "full_name": "Linxiushen/world-model-recovery",
-   "url": "https://github.com/Linxiushen/world-model-recovery",
-   "description": "Reproducible DINO-WM adaptation and closed-loop PushT experiments: paired evaluations, lightweight adapters and recorded replays.",
+   "full_name": "mingao-TAN/Find2Act-Bench",
+   "url": "https://github.com/mingao-TAN/Find2Act-Bench",
+   "description": "600 single-floor BEHAVIOR-1K mobile-manipulation episodes: Search & Grasp (V1) and Search & Dispose (V2).",
    "stars": 0,
-   "language": "HTML",
+   "language": "Python",
    "topics": [
-    "dino-wm",
+    "behavior-1k",
     "embodied-ai",
-    "lora",
-    "model-based-control",
-    "reproducibility",
-    "world-model"
+    "mobile-manipulation",
+    "object-navigation",
+    "omnigibson",
+    "robotics-benchmark",
+    "vision-language-action"
    ],
-   "created_at": "2026-12-02T03:22:17Z",
-   "pushed_at": "2026-12-02T03:23:02Z"
+   "created_at": "2026-12-05T05:23:42Z",
+   "pushed_at": "2026-12-05T07:18:20Z"
+  },
+  {
+   "full_name": "MPG0815/SYNAPTECH-NEURAL-KORTEX",
+   "url": "https://github.com/MPG0815/SYNAPTECH-NEURAL-KORTEX",
+   "description": "Sophie – lokales, autonomes KI-Begleitwesen mit Stimme, Kamera, Gedächtnis und Körper-Lernen. Modularer FastAPI-Core, SQLite-Neuronengraph, STT/TTS, Vision und emergente Persona – offline mit Ollama.",
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "ai",
+    "cognitive-architecture",
+    "computer-vision",
+    "embodied-ai",
+    "fastapi",
+    "local-llm",
+    "ollama",
+    "python",
+    "speech-to-text",
+    "sqlite",
+    "text-to-speech"
+   ],
+   "created_at": "2026-12-04T00:54:03Z",
+   "pushed_at": "2026-12-05T20:59:47Z"
+  },
+  {
+   "full_name": "jordicor/opticnerve",
+   "url": "https://github.com/jordicor/opticnerve",
+   "description": "The optic nerve between a camera and an AI brain: a Python engine, CLI and MCP server that lets Claude, Gemini, GPT, Grok or a local model see, hear, talk and move through a Tapo pan-tilt camera or a DJI Osmo Pocket 3.",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "ai-agent",
+    "ai-pet",
+    "claude",
+    "computer-vision",
+    "dji-osmo-pocket-3",
+    "embodied-ai",
+    "gemini",
+    "go2rtc",
+    "home-automation",
+    "mcp-server",
+    "ollama",
+    "onvif",
+    "ptz",
+    "python",
+    "realtime-ai",
+    "speech-to-text",
+    "tapo",
+    "tapo-c200",
+    "tapo-c210",
+    "voice-assistant"
+   ],
+   "created_at": "2026-12-05T03:23:12Z",
+   "pushed_at": "2026-12-05T23:06:04Z"
   },
   {
    "full_name": "Sharizilla/ME-ACT",
@@ -1697,6 +1661,23 @@
    "pushed_at": "2026-12-04T02:17:16Z"
   },
   {
+   "full_name": "anweat/agent-interaction-series",
+   "url": "https://github.com/anweat/agent-interaction-series",
+   "description": "Agent 交互原理：从浏览器到物理世界——23 篇系列文章、配图与调研笔记",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "ai-agent",
+    "chinese",
+    "computer-use",
+    "embodied-ai",
+    "llm-agent",
+    "mcp"
+   ],
+   "created_at": "2026-12-05T12:00:30Z",
+   "pushed_at": "2026-12-05T12:00:42Z"
+  },
+  {
    "full_name": "475519905/VirtuosoDex-100M-Sample",
    "url": "https://github.com/475519905/VirtuosoDex-100M-Sample",
    "description": "VirtuosoDex-100M Public Evaluation Sample: Sub-Millimeter 60fps Full-Body & Dexterous-Hand 3D Piano Performance Corpus (5 Works + 51-Bone Rig & 88-Key Geometry)",
@@ -1714,6 +1695,26 @@
    ],
    "created_at": "2026-12-03T02:35:03Z",
    "pushed_at": "2026-12-03T02:37:51Z"
+  },
+  {
+   "full_name": "JinnHuang/ai-infra-roles",
+   "url": "https://github.com/JinnHuang/ai-infra-roles",
+   "description": "AI infra / inference deployment roles · Shanghai & Ningbo",
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "edge-ai",
+    "embodied-ai",
+    "hiring",
+    "inference",
+    "jetson-orin-nano",
+    "onnxruntime",
+    "ros2",
+    "tensorrt",
+    "vla"
+   ],
+   "created_at": "2026-12-03T03:03:29Z",
+   "pushed_at": "2026-12-03T03:07:29Z"
   },
   {
    "full_name": "ssevindikx/KAVRA",
@@ -1745,65 +1746,6 @@
    "pushed_at": "2026-12-03T19:40:20Z"
   },
   {
-   "full_name": "YidaWeng/hierarchical-agentic-robotics",
-   "url": "https://github.com/YidaWeng/hierarchical-agentic-robotics",
-   "description": "Hierarchical robot control in two self-contained notebooks: a planner orchestrates specialist policies, with a compositional seen/unseen evaluation.",
-   "stars": 0,
-   "language": "Jupyter Notebook",
-   "topics": [
-    "agentic-ai",
-    "behavior-cloning",
-    "compositional-generalization",
-    "embodied-ai",
-    "hierarchical-rl",
-    "imitation-learning",
-    "language-grounding",
-    "pytorch",
-    "robotics"
-   ],
-   "created_at": "2026-12-02T09:34:34Z",
-   "pushed_at": "2026-12-04T19:24:36Z"
-  },
-  {
-   "full_name": "ZicoZhou10/simready-scene-synth",
-   "url": "https://github.com/ZicoZhou10/simready-scene-synth",
-   "description": "Photo-to-SimReady 3D scene compiler (OpenUSD, MuJoCo MJCF, Depth-11 Morton ROC, 7-DOF Franka IK, RTX ModernGL MRT & WebGL2 workbench)",
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "3d-reconstruction",
-    "embodied-ai",
-    "mujoco",
-    "openusd",
-    "robotics",
-    "synthetic-data",
-    "threejs",
-    "webgl2"
-   ],
-   "created_at": "2026-12-02T01:38:37Z",
-   "pushed_at": "2026-12-02T10:31:24Z"
-  },
-  {
-   "full_name": "JinnHuang/ai-infra-roles",
-   "url": "https://github.com/JinnHuang/ai-infra-roles",
-   "description": "AI infra / inference deployment roles · Shanghai & Ningbo",
-   "stars": 0,
-   "language": null,
-   "topics": [
-    "edge-ai",
-    "embodied-ai",
-    "hiring",
-    "inference",
-    "jetson-orin-nano",
-    "onnxruntime",
-    "ros2",
-    "tensorrt",
-    "vla"
-   ],
-   "created_at": "2026-12-03T03:03:29Z",
-   "pushed_at": "2026-12-03T03:07:29Z"
-  },
-  {
    "full_name": "Donaldisme/COMET-Wheel-Legged-Robot",
    "url": "https://github.com/Donaldisme/COMET-Wheel-Legged-Robot",
    "description": "COMET: 13-DOF Coupled Wheel-Legged Mobile Manipulator with Dual-Purpose Arm-Tail Whole-Body LQR Control (MuJoCo + 3D-Printed Hardware).",
@@ -1821,80 +1763,6 @@
    ],
    "created_at": "2026-12-03T15:49:38Z",
    "pushed_at": "2026-12-03T15:49:46Z"
-  },
-  {
-   "full_name": "wjy-Jerry/RoboForge",
-   "url": "https://github.com/wjy-Jerry/RoboForge",
-   "description": "Embodied AI platform for language-driven robot task planning, physics simulation, imitation learning and reproducible policy evaluation.",
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "ai-agents",
-    "behavior-cloning",
-    "benchmark",
-    "embodied-ai",
-    "imitation-learning",
-    "mujoco",
-    "pytorch",
-    "robot-learning",
-    "robot-manipulation",
-    "robotics"
-   ],
-   "created_at": "2026-12-04T04:35:40Z",
-   "pushed_at": "2026-12-04T04:48:16Z"
-  },
-  {
-   "full_name": "VanshGehlot/embodied-ai-data-loader",
-   "url": "https://github.com/VanshGehlot/embodied-ai-data-loader",
-   "description": "Python loader for Embodied AI Labs stereo egocentric robotics samples: stereo video, 500 Hz IMU, Kalibr calibration, action labels",
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "dataset",
-    "egocentric-vision",
-    "embodied-ai",
-    "imu",
-    "kalibr",
-    "robot-learning",
-    "robotics"
-   ],
-   "created_at": "2026-12-04T21:30:53Z",
-   "pushed_at": "2026-12-04T21:31:10Z"
-  },
-  {
-   "full_name": "clearyzm/mujoco-occlusion-nav",
-   "url": "https://github.com/clearyzm/mujoco-occlusion-nav",
-   "description": "Occlusion-aware safe visual navigation prototype for indoor delivery robots in MuJoCo (RGB-D perception, uncertainty prediction, velocity-sampling planning & reproducible audits).",
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "embodied-ai",
-    "mujoco",
-    "occlusion-aware",
-    "robotics",
-    "safe-navigation"
-   ],
-   "created_at": "2026-12-02T06:08:50Z",
-   "pushed_at": "2026-12-02T07:25:51Z"
-  },
-  {
-   "full_name": "tyfuser/edge-trt-pipeline",
-   "url": "https://github.com/tyfuser/edge-trt-pipeline",
-   "description": "Lock-free C++17 real-time edge inference pipeline & multi-client teleoperation control lease runtime for embodied AI robotics",
-   "stars": 0,
-   "language": "C++",
-   "topics": [
-    "cpp17",
-    "edge-inference",
-    "embodied-ai",
-    "lock-free",
-    "real-time",
-    "robotics",
-    "systems-programming",
-    "tensorrt"
-   ],
-   "created_at": "2026-12-02T16:07:18Z",
-   "pushed_at": "2026-12-03T09:29:14Z"
   },
   {
    "full_name": "wanorobotics/wano-bot",
@@ -1928,22 +1796,43 @@
    "pushed_at": "2026-12-03T14:42:02Z"
   },
   {
-   "full_name": "yuhongchen-leo/yuhongchen-leo.github.io",
-   "url": "https://github.com/yuhongchen-leo/yuhongchen-leo.github.io",
-   "description": "Personal research & engineering portfolio of Yuhong Chen (@ForthgoerGa) — Embodied AI, dexterous manipulation, 280-GPU data flywheels & VLA systems.",
+   "full_name": "wjy-Jerry/RoboForge",
+   "url": "https://github.com/wjy-Jerry/RoboForge",
+   "description": "Embodied AI platform for language-driven robot task planning, physics simulation, imitation learning and reproducible policy evaluation.",
    "stars": 0,
-   "language": "TypeScript",
+   "language": "Python",
    "topics": [
-    "astro",
-    "dexterous-manipulation",
+    "ai-agents",
+    "behavior-cloning",
+    "benchmark",
     "embodied-ai",
-    "github-pages",
-    "personal-website",
-    "portfolio",
+    "imitation-learning",
+    "mujoco",
+    "pytorch",
+    "robot-learning",
+    "robot-manipulation",
     "robotics"
    ],
-   "created_at": "2026-12-02T07:53:40Z",
-   "pushed_at": "2026-12-04T15:14:56Z"
+   "created_at": "2026-12-04T04:35:40Z",
+   "pushed_at": "2026-12-05T09:12:21Z"
+  },
+  {
+   "full_name": "VanshGehlot/embodied-ai-data-loader",
+   "url": "https://github.com/VanshGehlot/embodied-ai-data-loader",
+   "description": "Python loader for Embodied AI Labs stereo egocentric robotics samples: stereo video, 500 Hz IMU, Kalibr calibration, action labels",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "dataset",
+    "egocentric-vision",
+    "embodied-ai",
+    "imu",
+    "kalibr",
+    "robot-learning",
+    "robotics"
+   ],
+   "created_at": "2026-12-04T21:30:53Z",
+   "pushed_at": "2026-12-05T22:06:20Z"
   },
   {
    "full_name": "esrazaricc/RESCUE-UGV",
@@ -1961,29 +1850,6 @@
    ],
    "created_at": "2026-12-04T14:22:04Z",
    "pushed_at": "2026-12-04T15:36:24Z"
-  },
-  {
-   "full_name": "berito/robot-policy-evaluation",
-   "url": "https://github.com/berito/robot-policy-evaluation",
-   "description": "A codebase for evaluating and comparing robot policies under one protocol: success rates with 95% intervals, paired tests between settings, latency and memory, across models, action heads and benchmarks such as PushT and LIBERO.",
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "action-chunking",
-    "diffusion-policy",
-    "flow-matching-policy",
-    "imitation-learning",
-    "lerobot",
-    "libero",
-    "openvla",
-    "pi0",
-    "pusht",
-    "robot-learning",
-    "robotics",
-    "vision-language-action"
-   ],
-   "created_at": "2026-12-03T13:46:30Z",
-   "pushed_at": "2026-12-03T16:12:44Z"
   },
   {
    "full_name": "zhaodadu111/sem-cap",
@@ -2021,20 +1887,41 @@
    "pushed_at": "2026-12-04T17:27:19Z"
   },
   {
-   "full_name": "syshin-snu/b2ff",
-   "url": "https://github.com/syshin-snu/b2ff",
-   "description": "Back to the Familiar Future: Failure Recovery for VLA Policies via Pre-Imagined Milestone Selection (CoRL 2026)",
+   "full_name": "berito/robot-policy-evaluation",
+   "url": "https://github.com/berito/robot-policy-evaluation",
+   "description": "A codebase for evaluating and comparing robot policies under one protocol: success rates with 95% intervals, paired tests between settings, latency and memory, across models, action heads and benchmarks such as PushT and LIBERO.",
    "stars": 0,
    "language": "Python",
    "topics": [
-    "corl2026",
-    "failure-recovery",
+    "action-chunking",
+    "diffusion-policy",
+    "flow-matching-policy",
+    "imitation-learning",
+    "lerobot",
     "libero",
+    "openvla",
+    "pi0",
+    "pusht",
+    "robot-learning",
     "robotics",
     "vision-language-action"
    ],
-   "created_at": "2026-12-02T03:19:59Z",
-   "pushed_at": "2026-12-04T04:28:48Z"
+   "created_at": "2026-12-03T13:46:30Z",
+   "pushed_at": "2026-12-03T16:12:44Z"
+  },
+  {
+   "full_name": "JiahangBai/s2mem-project-page",
+   "url": "https://github.com/JiahangBai/s2mem-project-page",
+   "description": "Official project page for S²Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models.",
+   "stars": 0,
+   "language": "CSS",
+   "topics": [
+    "project-page",
+    "robotics",
+    "vision-language-action"
+   ],
+   "created_at": "2026-12-03T11:13:59Z",
+   "pushed_at": "2026-12-03T16:56:01Z"
   },
   {
    "full_name": "neil-robot/neil-vla",
@@ -2054,20 +1941,6 @@
    "pushed_at": "2026-12-04T11:20:13Z"
   },
   {
-   "full_name": "JiahangBai/s2mem-project-page",
-   "url": "https://github.com/JiahangBai/s2mem-project-page",
-   "description": "Official project page for S²Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models.",
-   "stars": 0,
-   "language": "CSS",
-   "topics": [
-    "project-page",
-    "robotics",
-    "vision-language-action"
-   ],
-   "created_at": "2026-12-03T11:13:59Z",
-   "pushed_at": "2026-12-03T16:56:01Z"
-  },
-  {
    "full_name": "desperati0n/smolvla-cross-attn-lora-diagnostics",
    "url": "https://github.com/desperati0n/smolvla-cross-attn-lora-diagnostics",
    "description": "End-to-End 10-Step Differentiable ODE Cross-Attention LoRA (0.47% Params, Frozen VLM) & Physical Causal Diagnostics for SmolVLA 450M",
@@ -2085,61 +1958,6 @@
    ],
    "created_at": "2026-12-03T11:46:27Z",
    "pushed_at": "2026-12-03T16:21:42Z"
-  },
-  {
-   "full_name": "visiondrag/vla-sim",
-   "url": "https://github.com/visiondrag/vla-sim",
-   "description": "Train, evaluate and deploy Vision-Language-Action policies (SmolVLA) in MuJoCo on a laptop GPU: LIBERO eval, Franka fine-tuning, and a simulated LeKiwi mobile manipulator with pick tasks and a ROS 2 bridge.",
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "gymnasium",
-    "imitation-learning",
-    "lekiwi",
-    "lerobot",
-    "mujoco",
-    "robotics",
-    "ros2",
-    "smolvla",
-    "vla"
-   ],
-   "created_at": "2026-12-02T03:38:23Z",
-   "pushed_at": "2026-12-02T03:39:14Z"
-  },
-  {
-   "full_name": "worv-ai/collaparte",
-   "url": "https://github.com/worv-ai/collaparte",
-   "description": "CollaParte: benchmarking and improving robot policies under timing shifts of uncontrolled partners. Benchmark, data and Fermata (hold / mask / gate).",
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "benchmark",
-    "bimanual-manipulation",
-    "imitation-learning",
-    "robotics",
-    "vla"
-   ],
-   "created_at": "2026-12-02T05:30:37Z",
-   "pushed_at": "2026-12-03T08:50:13Z"
-  },
-  {
-   "full_name": "yashpatadiya1724-cmyk/handcheck",
-   "url": "https://github.com/yashpatadiya1724-cmyk/handcheck",
-   "description": "Offline Rust CLI to pre-check robot & LeRobot training videos via ffmpeg (blur, freeze, exposure, FPS/resolution, duration outliers)",
-   "stars": 0,
-   "language": "Rust",
-   "topics": [
-    "cli",
-    "dataset",
-    "ffmpeg",
-    "lerobot",
-    "robotics",
-    "rust",
-    "video-quality",
-    "vla"
-   ],
-   "created_at": "2026-12-02T11:09:49Z",
-   "pushed_at": "2026-12-04T16:24:29Z"
   },
   {
    "full_name": "desperati0n/pi05-runtime-failure-monitor",
@@ -2203,47 +2021,22 @@
    "pushed_at": "2026-12-04T10:16:39Z"
   },
   {
-   "full_name": "zbrteamo/unitree-xr-teleop-dataset-auditor",
-   "url": "https://github.com/zbrteamo/unitree-xr-teleop-dataset-auditor",
-   "description": "Read-only offline Unitree xr_teleoperate & televuer episode auditor (G1 EDU, R1, H2): checks --motion R3 fields, hand snapshots & timestamps.",
+   "full_name": "Babean-cloud/phonebot-mjx-locomotion",
+   "url": "https://github.com/Babean-cloud/phonebot-mjx-locomotion",
+   "description": "Unofficial reimplementation of PhoneBot humanoid locomotion in MuJoCo MJX: torque-aware servo model, mirror-symmetric PPO, push recovery 84% → 28% falls",
    "stars": 0,
    "language": "Python",
    "topics": [
-    "humanoid-robot",
-    "imitation-learning",
-    "robotics",
-    "televuer",
-    "unitree",
-    "unitree-g1",
-    "unitree-h2",
-    "unitree-r1",
-    "unitree-sdk2",
-    "xr-teleoperate"
-   ],
-   "created_at": "2026-12-02T11:21:23Z",
-   "pushed_at": "2026-12-03T13:35:30Z"
-  },
-  {
-   "full_name": "zbrteamo/unitree-urdf-mjcf-drift-auditor",
-   "url": "https://github.com/zbrteamo/unitree-urdf-mjcf-drift-auditor",
-   "description": "Read-only offline Unitree URDF vs. MuJoCo MJCF & deploy.yaml drift auditor (G1, H2, R1): wrist/ankle limits, mid360_joint, mass & waist scale.",
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "humanoid-robot",
-    "mjcf",
+    "humanoid",
+    "jax",
     "mujoco",
+    "ppo",
+    "reinforcement-learning",
     "robotics",
-    "sim2real",
-    "unitree",
-    "unitree-g1",
-    "unitree-h2",
-    "unitree-r1",
-    "unitree-sdk2",
-    "urdf"
+    "sim2real"
    ],
-   "created_at": "2026-12-02T12:21:12Z",
-   "pushed_at": "2026-12-03T16:27:36Z"
+   "created_at": "2026-12-05T17:30:11Z",
+   "pushed_at": "2026-12-05T21:05:30Z"
   },
   {
    "full_name": "Lsmz-lqb/biped-selfcheck",
@@ -2289,27 +2082,6 @@
    "pushed_at": "2026-12-03T05:57:50Z"
   },
   {
-   "full_name": "zbrteamo/unitree-sdk2-dds-doctor",
-   "url": "https://github.com/zbrteamo/unitree-sdk2-dds-doctor",
-   "description": "Zero-dependency Unitree SDK2 & CycloneDDS doctor (G1 EDU, Go2 EDU, ROS 2 Jazzy): sport_lease check, 500ms XML generator & Close() guard.",
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "cyclonedds",
-    "dds",
-    "humanoid-robot",
-    "robotics",
-    "ros2",
-    "ros2-jazzy",
-    "unitree",
-    "unitree-g1",
-    "unitree-go2",
-    "unitree-sdk2"
-   ],
-   "created_at": "2026-12-02T07:25:55Z",
-   "pushed_at": "2026-12-03T13:34:56Z"
-  },
-  {
    "full_name": "Annoyingwinter/g1-nailong-laugh",
    "url": "https://github.com/Annoyingwinter/g1-nailong-laugh",
    "description": "宇树 G1 学跳「奶龙大笑」：手机视频 → GVHMR → GMR → SuperMimic 微调 → MuJoCo sim2sim 150 遍验证",
@@ -2328,118 +2100,48 @@
    "pushed_at": "2026-12-03T01:58:15Z"
   },
   {
-   "full_name": "DuhItzAniket/TwinForge",
-   "url": "https://github.com/DuhItzAniket/TwinForge",
-   "description": "Robotics digital twin studio: firmware-faithful MuJoCo simulation of an 18-servo hexapod, with actuator, power & thermal models, 16 simulated sensors, 7 worlds, gamepad control and a Windows app.",
+   "full_name": "patelshubham099/legged-joint-lab",
+   "url": "https://github.com/patelshubham099/legged-joint-lab",
+   "description": "From gear design to robot control: actuator/gearbox design, kinematics, dynamics, impedance control and Kalman filtering for a 2-DOF robot leg — with a live web dashboard",
    "stars": 0,
    "language": "Python",
    "topics": [
-    "arduino",
-    "digital-twin",
-    "embedded-systems",
-    "gamepad",
-    "hexapod",
-    "inverse-kinematics",
+    "actuator",
+    "control-systems",
+    "cycloidal-drive",
+    "gears",
+    "kalman-filter",
     "legged-robots",
-    "mujoco",
-    "physics-simulation",
-    "pid-control",
-    "pygame",
     "python",
+    "robot-dynamics",
     "robotics",
-    "sensor-simulation",
-    "simulation",
-    "thermal-modeling",
-    "windows-app"
+    "simulation"
    ],
-   "created_at": "2026-12-04T13:19:09Z",
-   "pushed_at": "2026-12-04T13:53:13Z"
+   "created_at": "2026-12-05T09:12:14Z",
+   "pushed_at": "2026-12-05T09:12:34Z"
   },
   {
-   "full_name": "Aron0709/quadruped-rl",
-   "url": "https://github.com/Aron0709/quadruped-rl",
-   "description": "Unitree Go1 quadruped learns to walk with PPO reinforcement learning in MuJoCo: custom Gymnasium env, reward design, domain randomization",
+   "full_name": "DarmawanRobotics/Dharma",
+   "url": "https://github.com/DarmawanRobotics/Dharma",
+   "description": "Robot-agnostic ROS 2 autonomy stack for legged and wheeled service robots: workspace template, bringup, docs and paper (Humble | Jazzy)",
    "stars": 0,
    "language": "Python",
    "topics": [
+    "autonomous-navigation",
+    "dharma",
+    "docker",
     "legged-robots",
-    "mujoco",
-    "ppo",
-    "python",
-    "quadruped",
-    "reinforcement-learning",
+    "lidar",
+    "localization",
+    "mobile-robot",
     "robotics",
-    "unitree"
+    "ros2",
+    "ros2-humble",
+    "ros2-jazzy",
+    "template"
    ],
-   "created_at": "2026-12-02T07:29:45Z",
-   "pushed_at": "2026-12-03T06:56:37Z"
-  },
-  {
-   "full_name": "rokbenko/caap",
-   "url": "https://github.com/rokbenko/caap",
-   "description": "Code as a Policy: the model writes the policy, the robot runs the code. An LLM writes, tests and fixes one Python file for an SO-101 robot arm. The file then runs alone, with no model and no network. A supervisor model steps in only when it gets stuck. NVIDIA Nemotron open weights, on Nebius Token F",
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "agentic-ai",
-    "code-as-policies",
-    "code-generation",
-    "hackathon",
-    "lerobot",
-    "llm",
-    "llm-agents",
-    "mujoco",
-    "nebius",
-    "nemotron",
-    "open-weights",
-    "physical-ai",
-    "program-synthesis",
-    "robot-arm",
-    "robot-learning",
-    "robot-manipulation",
-    "robotics",
-    "sandbox",
-    "sim-to-real",
-    "so-101"
-   ],
-   "created_at": "2026-12-02T08:45:20Z",
-   "pushed_at": "2026-12-02T19:04:39Z"
-  },
-  {
-   "full_name": "elanklatif-boop/howsure",
-   "url": "https://github.com/elanklatif-boop/howsure",
-   "description": "How sure can you be about a robot test result? Honest ranges, A vs B, and failure reasons.",
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "evaluation",
-    "lerobot",
-    "robot-learning",
-    "robotics",
-    "so101",
-    "statistics"
-   ],
-   "created_at": "2026-12-03T01:55:37Z",
-   "pushed_at": "2026-12-04T02:37:13Z"
-  },
-  {
-   "full_name": "shan1343/shape-so101-robot-learning-course",
-   "url": "https://github.com/shan1343/shape-so101-robot-learning-course",
-   "description": "SHAPE 로봇 학습 실습 자료 | SO-101 강화학습·모방학습",
-   "stars": 0,
-   "language": "HTML",
-   "topics": [
-    "education",
-    "imitation-learning",
-    "isaac-lab",
-    "lerobot",
-    "reinforcement-learning",
-    "robot-learning",
-    "robotics",
-    "so-101"
-   ],
-   "created_at": "2026-12-02T14:13:49Z",
-   "pushed_at": "2026-12-03T08:27:32Z"
+   "created_at": "2026-12-05T07:58:03Z",
+   "pushed_at": "2026-12-05T18:46:41Z"
   },
   {
    "full_name": "wu-make/episode-diff",
@@ -2493,25 +2195,22 @@
    "pushed_at": "2026-12-04T01:16:17Z"
   },
   {
-   "full_name": "zbrteamo/unitree-isaaclab3-sim2real-migrator",
-   "url": "https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator",
-   "description": "Zero-dependency Unitree Isaac Lab 3.0 sim-to-real migrator (G1, R1, H2, As2): .npz xyzw auditor, libonnxruntime.so & Eigen UB scanner.",
+   "full_name": "halonaK/isaaclab-franka-cabinet-curriculum",
+   "url": "https://github.com/halonaK/isaaclab-franka-cabinet-curriculum",
+   "description": "Isaac Lab Franka cabinet (Open-Drawer) reward-shaping curriculum for PPO: reach, align, grasp, open, smooth, auto-curriculum",
    "stars": 0,
    "language": "Python",
    "topics": [
+    "curriculum-learning",
+    "franka",
     "isaac-lab",
-    "onnxruntime",
-    "robotics",
-    "sim2real",
-    "unitree",
-    "unitree-as2",
-    "unitree-g1",
-    "unitree-h2",
-    "unitree-r1",
-    "unitree-sdk2"
+    "isaac-sim",
+    "ppo",
+    "reinforcement-learning",
+    "reward-shaping"
    ],
-   "created_at": "2026-12-02T05:24:10Z",
-   "pushed_at": "2026-12-03T22:40:30Z"
+   "created_at": "2026-12-05T04:00:23Z",
+   "pushed_at": "2026-12-05T04:02:25Z"
   },
   {
    "full_name": "SimonHtet/isaac-drone-follow",
@@ -2532,25 +2231,41 @@
    "pushed_at": "2026-12-03T05:54:57Z"
   },
   {
-   "full_name": "Bharathnanda/rtx5090-robotics-benchmarks",
-   "url": "https://github.com/Bharathnanda/rtx5090-robotics-benchmarks",
-   "description": "Single source of truth for RTX 5090 (Blackwell) robotics benchmarks: CUDA 13, LeRobot v0.7, Isaac Lab, VLA fine-tuning, and dataset QA.",
+   "full_name": "yushouer/Franka-Sim2Sim",
+   "url": "https://github.com/yushouer/Franka-Sim2Sim",
+   "description": "PPO-based Franka manipulation control with Isaac Lab–MuJoCo zero-shot policy transfer and dynamics domain randomization for robust pose reaching.",
    "stars": 0,
-   "language": null,
+   "language": "Python",
    "topics": [
-    "benchmarks",
-    "blackwell",
-    "cuda",
-    "dataset-qa",
-    "imitation-learning",
-    "isaac-lab",
-    "lerobot",
-    "pytorch",
-    "robotics",
-    "rtx-5090"
+    "domain-randomization",
+    "franka-panda",
+    "isaaclab",
+    "mujoco",
+    "ppo",
+    "sim2sim"
    ],
-   "created_at": "2026-12-02T10:22:39Z",
-   "pushed_at": "2026-12-02T10:22:47Z"
+   "created_at": "2026-12-05T14:11:49Z",
+   "pushed_at": "2026-12-05T14:30:05Z"
+  },
+  {
+   "full_name": "kimsniper/swerve_drive_amr_rl",
+   "url": "https://github.com/kimsniper/swerve_drive_amr_rl",
+   "description": "PPO-based reinforcement learning for holonomic path tracking and obstacle avoidance with a four-module swerve-drive AMR in MuJoCo.",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "autonomous-navigation",
+    "autonomous-robots",
+    "gymnasium-environment",
+    "gymnasium-robotics",
+    "mujoco",
+    "physical-ai",
+    "reinforcement-learning",
+    "reinforcement-learning-algorithms",
+    "stable-baselines3"
+   ],
+   "created_at": "2026-12-04T16:24:06Z",
+   "pushed_at": "2026-12-05T19:39:17Z"
   },
   {
    "full_name": "DexRetargetBench/h2r-bench",
@@ -2566,7 +2281,7 @@
     "robotics"
    ],
    "created_at": "2026-12-03T20:38:26Z",
-   "pushed_at": "2026-12-04T18:15:34Z"
+   "pushed_at": "2026-12-05T19:45:53Z"
   },
   {
    "full_name": "rayray12835/rp08-surgical-robot",
@@ -2626,36 +2341,350 @@
     "wokwi"
    ],
    "created_at": "2026-12-04T06:05:42Z",
-   "pushed_at": "2026-12-04T12:31:39Z"
+   "pushed_at": "2026-12-05T05:13:28Z"
   },
   {
-   "full_name": "arnavbonigala/beysim",
-   "url": "https://github.com/arnavbonigala/beysim",
-   "description": "Design, battle and 3D print Beyblades: CAD, MuJoCo physics battles, FEA, calibration and print-ready export for Metal Saga, Burst and X.",
+   "full_name": "FerdinandoConte/so101-voice-manipulation",
+   "url": "https://github.com/FerdinandoConte/so101-voice-manipulation",
+   "description": "Voice-driven manipulation on an SO-101 arm: LLM voice agent, 13 ACT policies, SmolVLA. 1st place, Mosaico Physical Education Vol. 1 (Milan 2026)",
    "stars": 0,
    "language": "Python",
    "topics": [
-    "3d-printing",
-    "beyblade",
-    "cad",
-    "design-tool",
-    "fea",
+    "act",
+    "elevenlabs",
+    "hackathon",
+    "imitation-learning",
+    "lerobot",
+    "mujoco",
+    "robotics",
+    "smolvla",
+    "so-101",
+    "voice-agent"
+   ],
+   "created_at": "2026-12-03T00:19:24Z",
+   "pushed_at": "2026-12-03T09:21:54Z"
+  },
+  {
+   "full_name": "thingtank-in/xlerobot_calibrate",
+   "url": "https://github.com/thingtank-in/xlerobot_calibrate",
+   "description": "Check, redo by hand, or redo automatically the LeRobot calibration of an XLeRobot's SO-101 arms, in Rust, with a MuJoCo digital twin that keeps the auto sweep clear of the cart.",
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "calibration",
+    "feetech",
+    "mujoco",
+    "rust",
+    "so-101",
+    "sts3215",
+    "xlerobot"
+   ],
+   "created_at": "2026-12-04T12:38:31Z",
+   "pushed_at": "2026-12-04T13:01:05Z"
+  },
+  {
+   "full_name": "dvcknee/adaptive-hexa-scorpion",
+   "url": "https://github.com/dvcknee/adaptive-hexa-scorpion",
+   "description": "Fault-tolerant 8-legged scorpion stack: CPG + Residual PPO in MuJoCo, 4-DOF tail IK, 50 Hz ONNX, and ROS 2 Humble.",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "mujoco",
+    "onnx",
+    "python",
+    "reinforcement-learning",
+    "robotics",
+    "ros2"
+   ],
+   "created_at": "2026-12-03T11:02:52Z",
+   "pushed_at": "2026-12-05T13:25:18Z"
+  },
+  {
+   "full_name": "chenhoucheng/piper-active-grasp",
+   "url": "https://github.com/chenhoucheng/piper-active-grasp",
+   "description": "Single-arm eye-in-hand active-viewpoint & hover pure-RGB self-referenced (RSE) closed-loop grasping on AgileX Piper + Orbbec Gemini 2 (Sim-to-Real).",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "active-vision",
+    "grasping",
+    "mujoco",
+    "robotics",
+    "sim-to-real",
+    "visual-servoing"
+   ],
+   "created_at": "2026-12-03T06:04:32Z",
+   "pushed_at": "2026-12-03T06:04:43Z"
+  },
+  {
+   "full_name": "test-aitest/Qurie",
+   "url": "https://github.com/test-aitest/Qurie",
+   "description": "Learn a robot arm task in a heat-aware sim, prove it in 1,000 worlds, then run it on the real arm.",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "lerobot",
     "mcp",
     "mujoco",
-    "physics-simulation",
-    "python",
-    "threejs"
+    "reinforcement-learning",
+    "robotics",
+    "servo",
+    "sim-to-real",
+    "so-101"
    ],
-   "created_at": "2026-12-02T03:34:46Z",
-   "pushed_at": "2026-12-04T11:07:23Z"
+   "created_at": "2026-12-05T05:29:10Z",
+   "pushed_at": "2026-12-05T19:00:46Z"
+  },
+  {
+   "full_name": "waxz/robot-studio",
+   "url": "https://github.com/waxz/robot-studio",
+   "description": "A local web application to inspect, check and analyse robot models, and to build simulation scenes with them. It loads URDF and xacro robots straight from ROS description packages (no ROS needed), moves their joints with a collision check, checks their physical properties",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "digital-twin",
+    "isaac-sim",
+    "mujoco"
+   ],
+   "created_at": "2026-12-04T16:56:03Z",
+   "pushed_at": "2026-12-05T22:05:10Z"
+  },
+  {
+   "full_name": "HooligansNext/Balancing-Cube",
+   "url": "https://github.com/HooligansNext/Balancing-Cube",
+   "description": "Work in progress: a 3D-printed reaction-wheel cube that will stand itself up, balance on its edges and corners, move between them, and react to people with motion and sound. ESP32, MPU6050, Nidec 24H motors.",
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "3d-printing",
+    "control-systems",
+    "cubli",
+    "embedded",
+    "esp32",
+    "mujoco",
+    "reaction-wheel",
+    "reinforcement-learning",
+    "robotics",
+    "self-balancing-robot"
+   ],
+   "created_at": "2026-12-04T10:18:41Z",
+   "pushed_at": "2026-12-04T10:18:43Z"
+  },
+  {
+   "full_name": "JiangGengrui/robot-learning-labs",
+   "url": "https://github.com/JiangGengrui/robot-learning-labs",
+   "description": "四个跑在 CPU 上的机器人学习实验：环境搭建、机械臂运动规划与控制、模仿学习、强化学习（MuJoCo + PyTorch）",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "imitation-learning",
+    "mujoco",
+    "python",
+    "reinforcement-learning",
+    "robotics"
+   ],
+   "created_at": "2026-12-03T09:47:47Z",
+   "pushed_at": "2026-12-03T09:48:21Z"
+  },
+  {
+   "full_name": "thingtank-in/xlerobot_playground",
+   "url": "https://github.com/thingtank-in/xlerobot_playground",
+   "description": "Experiments, task packages and hardware add-ons for XLeRobot, built on xlerobot_rl.",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "mujoco",
+    "reinforcement-learning",
+    "robotics",
+    "xlerobot"
+   ],
+   "created_at": "2026-12-03T02:21:45Z",
+   "pushed_at": "2026-12-05T13:28:35Z"
+  },
+  {
+   "full_name": "Namitha070810/transfer-aware-multi-task-rl",
+   "url": "https://github.com/Namitha070810/transfer-aware-multi-task-rl",
+   "description": "Transfer-Aware Adaptive Deep Reinforcement Learning for Multi-Task Robotic Control using SAC, with an adaptive task scheduler that leverages task difficulty, learning progress, and directional knowledge transfer to improve learning efficiency and reduce negative transfer across robotic tasks.",
+   "stars": 0,
+   "language": "HTML",
+   "topics": [
+    "deep-reinforcement-learning",
+    "gymnasium",
+    "metaworld",
+    "mujoco",
+    "multi-task-reinforcement-learning",
+    "python",
+    "pytorch",
+    "reinforcement-learning",
+    "robotic-manipulation",
+    "robotics",
+    "soft-actor-critic",
+    "transfer-learning"
+   ],
+   "created_at": "2026-12-03T15:42:44Z",
+   "pushed_at": "2026-12-03T16:20:52Z"
+  },
+  {
+   "full_name": "Booddda/spherical-pusher-rl",
+   "url": "https://github.com/Booddda/spherical-pusher-rl",
+   "description": "\"PPO agent pushing a bottle into a target with a spherical pusher (MuJoCo, Stable-Baselines3)",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "mujoco",
+    "ppo",
+    "pushing",
+    "reinforcement-learning",
+    "robotics"
+   ],
+   "created_at": "2026-12-03T15:03:12Z",
+   "pushed_at": "2026-12-04T19:56:04Z"
+  },
+  {
+   "full_name": "shyan-shah/loopwerks-sim",
+   "url": "https://github.com/shyan-shah/loopwerks-sim",
+   "description": "Agent-run commissioning for liquid cooled AI racks, simulated in MuJoCo: a robot arm couples to each port, agents run fill, flush, purge, pressure hold and leak check, and write the record.",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "ai-agents",
+    "data-centers",
+    "liquid-cooling",
+    "mujoco",
+    "python",
+    "robotics",
+    "simulation"
+   ],
+   "created_at": "2026-12-03T20:05:30Z",
+   "pushed_at": "2026-12-04T00:52:08Z"
+  },
+  {
+   "full_name": "thingtank-in/xlerobot_rl",
+   "url": "https://github.com/thingtank-in/xlerobot_rl",
+   "description": "RL training environments and sim-to-real recipe for XLeRobot (MuJoCo, ONNX export).",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "mujoco",
+    "reinforcement-learning",
+    "robotics",
+    "sim-to-real",
+    "xlerobot"
+   ],
+   "created_at": "2026-12-03T02:21:28Z",
+   "pushed_at": "2026-12-05T13:28:37Z"
+  },
+  {
+   "full_name": "GeoJeffrey/mango-harvest-drone",
+   "url": "https://github.com/GeoJeffrey/mango-harvest-drone",
+   "description": "Perception and control for an autonomous mango-harvesting drone: YOLOv8 detection, ResNet34 ripeness, fruit-size ranging, PID visual servoing, tested closed-loop in a 3D simulation",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "agriculture",
+    "computer-vision",
+    "deep-learning",
+    "drone",
+    "midas",
+    "monocular-depth",
+    "mujoco",
+    "pid-control",
+    "pytorch",
+    "robotics",
+    "simulation",
+    "transfer-learning",
+    "visual-servoing",
+    "yolov8"
+   ],
+   "created_at": "2026-12-03T03:12:39Z",
+   "pushed_at": "2026-12-03T19:11:09Z"
+  },
+  {
+   "full_name": "baristanunal/sac-td3-her-pusher",
+   "url": "https://github.com/baristanunal/sac-td3-her-pusher",
+   "description": "SAC vs TD3 (± Hindsight Experience Replay) on the MuJoCo Pusher robotic-arm task — Bilkent CS 461 project",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "gymnasium",
+    "hindsight-experience-replay",
+    "mujoco",
+    "pytorch",
+    "reinforcement-learning",
+    "robotics",
+    "soft-actor-critic",
+    "td3"
+   ],
+   "created_at": "2026-12-05T16:55:25Z",
+   "pushed_at": "2026-12-05T16:55:34Z"
+  },
+  {
+   "full_name": "feizaodemon/mujoco-impedance-control",
+   "url": "https://github.com/feizaodemon/mujoco-impedance-control",
+   "description": "Torque-level Cartesian impedance control and DLS-IK for a 7-DOF Franka FR3 in MuJoCo (pure NumPy, no ROS).",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "control-theory",
+    "franka",
+    "impedance-control",
+    "inverse-kinematics",
+    "mujoco",
+    "numpy",
+    "python",
+    "robotics"
+   ],
+   "created_at": "2026-12-04T11:29:34Z",
+   "pushed_at": "2026-12-04T11:32:05Z"
+  },
+  {
+   "full_name": "xity4uu-a11y/synthetic-dream-engine",
+   "url": "https://github.com/xity4uu-a11y/synthetic-dream-engine",
+   "description": "Synthetic failure-scenario generator for humanoid robots — Hybrid LLM Dreamer, MuJoCo physics, Critic verifier, and OpenUSD bridge for Isaac Sim",
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "humanoid-robots",
+    "isaac-sim",
+    "mujoco",
+    "openusd",
+    "robotics",
+    "sim2real",
+    "synthetic-data"
+   ],
+   "created_at": "2026-12-03T04:26:05Z",
+   "pushed_at": "2026-12-03T04:26:21Z"
   }
  ],
  "star_growth_top": [
   {
+   "full_name": "HappyFox001/CleanJepa",
+   "url": "https://github.com/HappyFox001/CleanJepa",
+   "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
+   "stars": 403,
+   "language": "Python",
+   "topics": [
+    "deep-learning",
+    "i-jepa",
+    "jepa",
+    "model-based-rl",
+    "python",
+    "pytorch",
+    "representation-learning",
+    "self-supervised-learning",
+    "v-jepa",
+    "vision-transformer",
+    "world-models"
+   ],
+   "created_at": "2026-11-30T16:35:05Z",
+   "pushed_at": "2026-12-05T16:40:12Z",
+   "stars_delta": 122
+  },
+  {
    "full_name": "ruvnet/RuView",
    "url": "https://github.com/ruvnet/RuView",
    "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-   "stars": 106111,
+   "stars": 106217,
    "language": "Rust",
    "topics": [
     "claude",
@@ -2679,35 +2708,14 @@
     "wifi-security"
    ],
    "created_at": "2025-06-07T04:32:30Z",
-   "pushed_at": "2026-12-04T18:12:01Z",
-   "stars_delta": 125
-  },
-  {
-   "full_name": "Axial-Compute/runout",
-   "url": "https://github.com/Axial-Compute/runout",
-   "description": "Double-precision GPU clearance, swept disassembly, and wall-thickness verification for CAD assemblies, with direct triangle-mesh contact for MuJoCo Warp.",
-   "stars": 142,
-   "language": "Python",
-   "topics": [
-    "assembly",
-    "bvh",
-    "cad",
-    "collision-detection",
-    "dfm",
-    "gpu",
-    "mujoco",
-    "nvidia-warp",
-    "robotics"
-   ],
-   "created_at": "2026-12-03T15:24:06Z",
-   "pushed_at": "2026-12-03T17:37:50Z",
-   "stars_delta": 116
+   "pushed_at": "2026-12-05T18:10:38Z",
+   "stars_delta": 106
   },
   {
    "full_name": "bilawalsidhu/gods-eye-view",
    "url": "https://github.com/bilawalsidhu/gods-eye-view",
    "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
-   "stars": 68108,
+   "stars": 68214,
    "language": "JavaScript",
    "topics": [
     "3d-globe",
@@ -2724,37 +2732,46 @@
     "worldview"
    ],
    "created_at": "2026-06-22T23:37:22Z",
-   "pushed_at": "2026-12-04T23:03:18Z",
-   "stars_delta": 109
+   "pushed_at": "2026-12-05T22:10:09Z",
+   "stars_delta": 106
   },
   {
-   "full_name": "HappyFox001/CleanJepa",
-   "url": "https://github.com/HappyFox001/CleanJepa",
-   "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
-   "stars": 281,
-   "language": "Python",
+   "full_name": "joaquin-ortiz-4/world-creator-2026",
+   "url": "https://github.com/joaquin-ortiz-4/world-creator-2026",
+   "description": "World Creator 2026: real-time terrain and landscape generator for Windows 10/11, with procedural erosion filters, GPU heightmap sculpting, biome material layers and node-based distribution for environment artists and level designers.",
+   "stars": 57,
+   "language": "Rust",
    "topics": [
-    "deep-learning",
-    "i-jepa",
-    "jepa",
-    "model-based-rl",
-    "python",
-    "pytorch",
-    "representation-learning",
-    "self-supervised-learning",
-    "v-jepa",
-    "vision-transformer",
-    "world-models"
+    "creator",
+    "creator-tools",
+    "creator-workflow",
+    "world",
+    "world-creator-2026",
+    "world-creator-2026-download",
+    "world-creator-2026-free",
+    "world-creator-2026-installer",
+    "world-creator-2026-setup",
+    "world-creator-2026-windows",
+    "world-manager",
+    "world-model",
+    "world-models",
+    "world-of-warcraft",
+    "worldbuilding",
+    "worlded",
+    "worldofmysteries",
+    "worldofwarcraft",
+    "worldquant",
+    "worldquant-brain"
    ],
-   "created_at": "2026-11-30T16:35:05Z",
-   "pushed_at": "2026-12-04T18:31:34Z",
-   "stars_delta": 82
+   "created_at": "2026-12-03T23:46:17Z",
+   "pushed_at": "2026-12-03T23:51:15Z",
+   "stars_delta": 57
   },
   {
    "full_name": "earthtojake/text-to-cad",
    "url": "https://github.com/earthtojake/text-to-cad",
    "description": "Design physical products with AI",
-   "stars": 28123,
+   "stars": 28174,
    "language": "Python",
    "topics": [
     "agents",
@@ -2768,72 +2785,142 @@
     "text-to-cad"
    ],
    "created_at": "2026-04-22T01:09:45Z",
-   "pushed_at": "2026-12-04T22:44:41Z",
-   "stars_delta": 60
+   "pushed_at": "2026-12-05T20:17:36Z",
+   "stars_delta": 51
   },
   {
-   "full_name": "deeplethe/utopia",
-   "url": "https://github.com/deeplethe/utopia",
-   "description": "World's first open-source enterprise world model.",
-   "stars": 9016,
-   "language": "Rust",
+   "full_name": "michaelrubloff/splat-walkthrough",
+   "url": "https://github.com/michaelrubloff/splat-walkthrough",
+   "description": "Turn a Gaussian splat into video that looks filmed on a phone. A free skill for Claude Code and other AI coding agents, rendering with Remotion, HyperFrames or PlayCanvas.",
+   "stars": 69,
+   "language": "TypeScript",
    "topics": [
-    "agent-memory",
-    "bitemporal",
-    "graphrag",
-    "knowledge-base",
-    "knowledge-graph",
-    "llm",
-    "ontology",
-    "pgvector",
-    "postgresql",
-    "rag",
-    "rust",
-    "self-hosted",
-    "semantic-search",
-    "temporal-knowledge-graph",
-    "world-model"
+    "3d-reconstruction",
+    "3dgs",
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "claude-skills",
+    "gaussian-splats",
+    "gaussian-splatting",
+    "hyperframes",
+    "playcanvas",
+    "radiance-fields",
+    "remotion",
+    "sparkjs",
+    "threejs",
+    "video-generation"
    ],
-   "created_at": "2026-08-07T19:33:17Z",
-   "pushed_at": "2026-12-04T15:17:11Z",
-   "stars_delta": 42
+   "created_at": "2026-12-03T17:30:47Z",
+   "pushed_at": "2026-12-04T15:48:54Z",
+   "stars_delta": 39
   },
   {
-   "full_name": "google-deepmind/mujoco",
-   "url": "https://github.com/google-deepmind/mujoco",
-   "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
-   "stars": 18727,
-   "language": "C++",
-   "topics": [
-    "mujoco",
-    "physics",
-    "robotics"
-   ],
-   "created_at": "2021-08-27T12:25:48Z",
-   "pushed_at": "2026-12-04T22:04:22Z",
-   "stars_delta": 29
+   "full_name": "xiyuanyang45/FlashRobo",
+   "url": "https://github.com/xiyuanyang45/FlashRobo",
+   "description": "FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning",
+   "stars": 36,
+   "language": "Python",
+   "topics": [],
+   "created_at": "2026-12-03T07:57:17Z",
+   "pushed_at": "2026-12-04T22:41:05Z",
+   "stars_delta": 33
   },
   {
-   "full_name": "dobotwam/dobot-nexus",
-   "url": "https://github.com/dobotwam/dobot-nexus",
-   "description": "Dobot Nexus: Pi0/Pi0.5 VLA training, RECAP, Memory, and robot deployment. Apache-2.0.",
-   "stars": 151,
+   "full_name": "Robbyant/lingbot-map",
+   "url": "https://github.com/Robbyant/lingbot-map",
+   "description": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
+   "stars": 19537,
    "language": "Python",
    "topics": [
-    "imitation-learning",
-    "pytorch",
-    "robotics",
-    "vision-language-action"
+    "3d-reconstruction",
+    "3d-vision",
+    "computer-vision",
+    "multi-view-stereo",
+    "reconstruction",
+    "slam"
    ],
-   "created_at": "2026-09-02T07:07:13Z",
-   "pushed_at": "2026-12-02T01:37:20Z",
-   "stars_delta": 23
+   "created_at": "2026-04-15T17:59:48Z",
+   "pushed_at": "2026-12-04T06:34:39Z",
+   "stars_delta": 25
+  },
+  {
+   "full_name": "jushengzhang/robot-weight-debugging",
+   "url": "https://github.com/jushengzhang/robot-weight-debugging",
+   "description": "First release for Can LLMs Debug Robots by Editing Their Weights? Code, 65-row edit, 16 experiment logs and evidence. V2 and real-robot experiments in progress.",
+   "stars": 667,
+   "language": "Python",
+   "topics": [
+    "model-editing",
+    "robotics",
+    "vision-language-action",
+    "weight-space-programming"
+   ],
+   "created_at": "2026-11-09T05:00:18Z",
+   "pushed_at": "2026-11-09T05:31:05Z",
+   "stars_delta": 24
+  },
+  {
+   "full_name": "Axial-Compute/runout",
+   "url": "https://github.com/Axial-Compute/runout",
+   "description": "Double-precision GPU clearance, swept disassembly, and wall-thickness verification for CAD assemblies, with direct triangle-mesh contact for MuJoCo Warp.",
+   "stars": 164,
+   "language": "Python",
+   "topics": [
+    "assembly",
+    "bvh",
+    "cad",
+    "collision-detection",
+    "dfm",
+    "gpu",
+    "mujoco",
+    "nvidia-warp",
+    "robotics"
+   ],
+   "created_at": "2026-12-03T15:24:06Z",
+   "pushed_at": "2026-12-03T17:37:50Z",
+   "stars_delta": 22
+  },
+  {
+   "full_name": "open-embodied/open-embodied",
+   "url": "https://github.com/open-embodied/open-embodied",
+   "description": "open-embodied The open source robot system for embodied time",
+   "stars": 665,
+   "language": "Python",
+   "topics": [
+    "embodied-ai"
+   ],
+   "created_at": "2025-04-18T09:20:00Z",
+   "pushed_at": "2026-11-29T06:42:51Z",
+   "stars_delta": 21
+  },
+  {
+   "full_name": "rsasaki0109/visloc-rs",
+   "url": "https://github.com/rsasaki0109/visloc-rs",
+   "description": "SfM, MVS, visual-inertial SLAM, 3D Gaussian Splatting and map-based localization in Rust",
+   "stars": 370,
+   "language": "Rust",
+   "topics": [
+    "3d-reconstruction",
+    "computer-vision",
+    "gaussian-splatting",
+    "localization",
+    "robotics",
+    "rust",
+    "sfm",
+    "slam",
+    "visual-inertial-odometry",
+    "visual-slam"
+   ],
+   "created_at": "2026-05-05T02:35:57Z",
+   "pushed_at": "2026-12-05T23:03:06Z",
+   "stars_delta": 19
   },
   {
    "full_name": "vllm-project/vllm-omni",
    "url": "https://github.com/vllm-project/vllm-omni",
    "description": "A framework for efficient model inference with omni-modality models",
-   "stars": 8120,
+   "stars": 8137,
    "language": "Python",
    "topics": [
     "audio-generation",
@@ -2848,127 +2935,309 @@
     "world-model"
    ],
    "created_at": "2025-09-11T00:34:43Z",
-   "pushed_at": "2026-12-04T22:40:35Z",
-   "stars_delta": 23
-  },
-  {
-   "full_name": "Robbyant/lingbot-map",
-   "url": "https://github.com/Robbyant/lingbot-map",
-   "description": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
-   "stars": 19512,
-   "language": "Python",
-   "topics": [
-    "3d-reconstruction",
-    "3d-vision",
-    "computer-vision",
-    "multi-view-stereo",
-    "reconstruction",
-    "slam"
-   ],
-   "created_at": "2026-04-15T17:59:48Z",
-   "pushed_at": "2026-12-04T06:34:39Z",
-   "stars_delta": 20
-  },
-  {
-   "full_name": "google-research/x-as-policies",
-   "url": "https://github.com/google-research/x-as-policies",
-   "description": "Official codebase for \"Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents\" (arXiv:2611.34778) — X-Harness, a modular policy-harness framework and evaluation suite across 8 simulation benchmarks.",
-   "stars": 59,
-   "language": "Python",
-   "topics": [
-    "agentic-robotics",
-    "embodied-ai",
-    "harness-engineering",
-    "manipulation",
-    "robot-learning",
-    "robotics",
-    "vision-language-action",
-    "vla",
-    "vlm",
-    "x-harness"
-   ],
-   "created_at": "2026-11-08T05:32:13Z",
-   "pushed_at": "2026-12-04T07:41:36Z",
-   "stars_delta": 19
-  },
-  {
-   "full_name": "jushengzhang/robot-weight-debugging",
-   "url": "https://github.com/jushengzhang/robot-weight-debugging",
-   "description": "First release for Can LLMs Debug Robots by Editing Their Weights? Code, 65-row edit, 16 experiment logs and evidence. V2 and real-robot experiments in progress.",
-   "stars": 643,
-   "language": "Python",
-   "topics": [
-    "model-editing",
-    "robotics",
-    "vision-language-action",
-    "weight-space-programming"
-   ],
-   "created_at": "2026-11-09T05:00:18Z",
-   "pushed_at": "2026-11-09T05:31:05Z",
-   "stars_delta": 18
-  },
-  {
-   "full_name": "open-embodied/open-embodied",
-   "url": "https://github.com/open-embodied/open-embodied",
-   "description": "open-embodied The open source robot system for embodied time",
-   "stars": 644,
-   "language": "Python",
-   "topics": [
-    "embodied-ai"
-   ],
-   "created_at": "2025-04-18T09:20:00Z",
-   "pushed_at": "2026-11-29T06:42:51Z",
+   "pushed_at": "2026-12-05T17:34:29Z",
    "stars_delta": 17
   },
   {
-   "full_name": "real2worlds2real/real2worlds2real",
-   "url": "https://github.com/real2worlds2real/real2worlds2real",
-   "description": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
-   "stars": 239,
+   "full_name": "ant-research/4DAnyone",
+   "url": "https://github.com/ant-research/4DAnyone",
+   "description": "[SIGGRAPH Asia 2026] 4DAnyone: Create Anyone in 4D from a Casual Monocular Video",
+   "stars": 1599,
    "language": "Python",
    "topics": [
-    "agentic-robotics",
-    "physics-simulation",
-    "real2sim",
-    "robot-learning",
-    "robot-manipulation",
-    "sim2real"
+    "4d-gaussian-splatting",
+    "generative-ai",
+    "generative-model",
+    "video-generation",
+    "video-world-model"
    ],
-   "created_at": "2026-11-26T09:01:59Z",
-   "pushed_at": "2026-12-02T19:41:45Z",
+   "created_at": "2026-08-10T07:46:06Z",
+   "pushed_at": "2026-11-25T13:34:29Z",
+   "stars_delta": 17
+  },
+  {
+   "full_name": "baidu-baige/LoongForge",
+   "url": "https://github.com/baidu-baige/LoongForge",
+   "description": "A high-performance framework for training LLMs, VLMs, diffusion, and embodied models on NVIDIA GPUs and Kunlun XPUs.  Supports  Pi0.5, GR00T-N1.7, FastWAM, Cosmos3, DreamZero, DeepSeek-V4,  GLM-5.3, Kimi-K3 and more.",
+   "stars": 1031,
+   "language": "Python",
+   "topics": [
+    "gpu",
+    "kunlun",
+    "llm",
+    "lora",
+    "megatron",
+    "mid-training",
+    "pretraining",
+    "sft",
+    "torch",
+    "vla",
+    "vlm",
+    "wam",
+    "wan",
+    "xpu"
+   ],
+   "created_at": "2026-04-23T08:45:42Z",
+   "pushed_at": "2026-12-04T12:22:23Z",
+   "stars_delta": 16
+  },
+  {
+   "full_name": "nssmd/awesome-robot-use-agents",
+   "url": "https://github.com/nssmd/awesome-robot-use-agents",
+   "description": "Awesome Robot-Use Agents: 600+ verified papers on foundation-model agents that operate robots, organized by a five-axis taxonomy, with a leaderboard snapshot and open-weight models",
+   "stars": 21,
+   "language": "Python",
+   "topics": [],
+   "created_at": "2026-12-04T06:18:21Z",
+   "pushed_at": "2026-12-05T07:33:57Z",
+   "stars_delta": 16
+  },
+  {
+   "full_name": "google-deepmind/mujoco",
+   "url": "https://github.com/google-deepmind/mujoco",
+   "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
+   "stars": 18742,
+   "language": "C++",
+   "topics": [
+    "mujoco",
+    "physics",
+    "robotics"
+   ],
+   "created_at": "2021-08-27T12:25:48Z",
+   "pushed_at": "2026-12-05T17:08:23Z",
    "stars_delta": 15
   },
   {
-   "full_name": "harry7557558/spirula-studio",
-   "url": "https://github.com/harry7557558/spirula-studio",
-   "description": "Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.",
-   "stars": 2736,
-   "language": "C++",
+   "full_name": "NVIDIA/skills",
+   "url": "https://github.com/NVIDIA/skills",
+   "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
+   "stars": 4351,
+   "language": "Python",
    "topics": [
-    "360-camera",
-    "3d-gaussian-splatting",
-    "3d-reconstruction",
-    "3dgs",
-    "3dgs-acceleration",
-    "computer-vision",
-    "cross-vendor",
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agents",
     "cuda",
-    "gaussian-splatting",
-    "mesh-generation",
-    "quantized-training",
-    "structure-from-motion",
-    "vram-optimization",
-    "vulkan"
+    "developer-tools",
+    "llm",
+    "omniverse",
+    "physical-ai",
+    "rag",
+    "robotics",
+    "simulation"
    ],
-   "created_at": "2024-05-04T03:03:05Z",
-   "pushed_at": "2026-12-04T14:36:22Z",
+   "created_at": "2026-02-25T21:54:05Z",
+   "pushed_at": "2026-12-05T10:09:23Z",
    "stars_delta": 15
+  },
+  {
+   "full_name": "hku-sail/SdLIP",
+   "url": "https://github.com/hku-sail/SdLIP",
+   "description": "Official code of \"What and Where: Side-Decoupled Language-Image Pre-Training\"",
+   "stars": 42,
+   "language": "Python",
+   "topics": [
+    "multimodal-llm",
+    "spatial-intelligence",
+    "vision-foundation-model",
+    "vla"
+   ],
+   "created_at": "2026-12-02T06:28:48Z",
+   "pushed_at": "2026-12-02T12:57:51Z",
+   "stars_delta": 15
+  },
+  {
+   "full_name": "LynnReal-AI/LynnReal",
+   "url": "https://github.com/LynnReal-AI/LynnReal",
+   "description": "Hand-controlled video world models with full-sequence and three-step causal generation.",
+   "stars": 239,
+   "language": "Python",
+   "topics": [
+    "camera-control",
+    "causal-generation",
+    "efficient-inference",
+    "hand-control",
+    "image-to-video",
+    "video-generation",
+    "world-model"
+   ],
+   "created_at": "2026-11-15T05:45:18Z",
+   "pushed_at": "2026-11-28T14:10:40Z",
+   "stars_delta": 14
+  },
+  {
+   "full_name": "VAST-AI-Research/TripoSR",
+   "url": "https://github.com/VAST-AI-Research/TripoSR",
+   "description": "TripoSR: Fast 3D Object Reconstruction from a Single Image",
+   "stars": 7587,
+   "language": "Python",
+   "topics": [
+    "3d-assets",
+    "3d-reconstruction",
+    "feed-forward-3d",
+    "generative-3d",
+    "tripo"
+   ],
+   "created_at": "2024-02-07T10:31:04Z",
+   "pushed_at": "2026-06-04T07:11:09Z",
+   "stars_delta": 14
+  },
+  {
+   "full_name": "dobotwam/dobot-nexus",
+   "url": "https://github.com/dobotwam/dobot-nexus",
+   "description": "Dobot Nexus: Pi0/Pi0.5 VLA training, RECAP, Memory, and robot deployment. Apache-2.0.",
+   "stars": 164,
+   "language": "Python",
+   "topics": [
+    "imitation-learning",
+    "pytorch",
+    "robotics",
+    "vision-language-action"
+   ],
+   "created_at": "2026-09-02T07:07:13Z",
+   "pushed_at": "2026-12-02T01:37:20Z",
+   "stars_delta": 13
+  },
+  {
+   "full_name": "commaai/openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "stars": 64321,
+   "language": "Python",
+   "topics": [
+    "advanced-driver-assistance-systems",
+    "driver-assistance-systems",
+    "robotics"
+   ],
+   "created_at": "2016-11-24T01:33:30Z",
+   "pushed_at": "2026-12-05T16:21:42Z",
+   "stars_delta": 12
+  },
+  {
+   "full_name": "Octoday-Hub/Embodied-AI",
+   "url": "https://github.com/Octoday-Hub/Embodied-AI",
+   "description": "「Octoday Hub 星期八具身智能生态社区」聚合论文、项目、课程、工具、数据集、招聘等资源，连接全球开发者、研究者与产业伙伴。",
+   "stars": 3310,
+   "language": null,
+   "topics": [
+    "awesome-list",
+    "community",
+    "embodied-ai",
+    "jobs",
+    "papers",
+    "research",
+    "robot",
+    "robot-learning",
+    "robotics",
+    "tools"
+   ],
+   "created_at": "2026-05-10T07:59:01Z",
+   "pushed_at": "2026-12-04T13:45:15Z",
+   "stars_delta": 12
+  },
+  {
+   "full_name": "yuhangdai427/NoPeWorld",
+   "url": "https://github.com/yuhangdai427/NoPeWorld",
+   "description": "Non-penetrating World Models",
+   "stars": 143,
+   "language": "Python",
+   "topics": [
+    "benchmark",
+    "diffusion-transformer",
+    "video-generation",
+    "video-world-model",
+    "world-model"
+   ],
+   "created_at": "2026-11-20T09:26:09Z",
+   "pushed_at": "2026-11-23T04:03:19Z",
+   "stars_delta": 12
+  },
+  {
+   "full_name": "huggingface/lerobot",
+   "url": "https://github.com/huggingface/lerobot",
+   "description": "🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning",
+   "stars": 29250,
+   "language": "Python",
+   "topics": [],
+   "created_at": "2024-01-26T15:50:41Z",
+   "pushed_at": "2026-12-05T03:31:58Z",
+   "stars_delta": 12
+  },
+  {
+   "full_name": "Developer-Y/cs-video-courses",
+   "url": "https://github.com/Developer-Y/cs-video-courses",
+   "description": "List of Computer Science courses with video lectures.",
+   "stars": 85131,
+   "language": null,
+   "topics": [
+    "algorithms",
+    "bioinformatics",
+    "computational-biology",
+    "computational-physics",
+    "computer-architecture",
+    "computer-science",
+    "computer-vision",
+    "database-systems",
+    "databases",
+    "deep-learning",
+    "embedded-systems",
+    "machine-learning",
+    "quantum-computing",
+    "reinforcement-learning",
+    "robotics",
+    "security",
+    "systems",
+    "web-development"
+   ],
+   "created_at": "2016-10-21T17:02:11Z",
+   "pushed_at": "2026-11-28T05:57:08Z",
+   "stars_delta": 11
+  },
+  {
+   "full_name": "changxuanfan/RoboTeam",
+   "url": "https://github.com/changxuanfan/RoboTeam",
+   "description": "RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time ",
+   "stars": 72,
+   "language": "Python",
+   "topics": [
+    "benchmark",
+    "llm-agents",
+    "mujoco",
+    "multi-agent",
+    "real-time",
+    "robot-manipulation",
+    "robotics",
+    "vision-language-models"
+   ],
+   "created_at": "2026-10-28T02:11:33Z",
+   "pushed_at": "2026-11-28T07:54:29Z",
+   "stars_delta": 10
+  },
+  {
+   "full_name": "nv-tlabs/lyra",
+   "url": "https://github.com/nv-tlabs/lyra",
+   "description": "Project Lyra: Open Generative 3D World Models",
+   "stars": 2984,
+   "language": "Python",
+   "topics": [
+    "3d",
+    "diffusion",
+    "gaussians",
+    "video",
+    "world-model"
+   ],
+   "created_at": "2025-09-09T14:43:31Z",
+   "pushed_at": "2026-07-20T17:07:42Z",
+   "stars_delta": 10
   },
   {
    "full_name": "makerspet/oomwoo",
    "url": "https://github.com/makerspet/oomwoo",
    "description": "Open-source vacuum robot cleaner",
-   "stars": 13313,
+   "stars": 13323,
    "language": "Python",
    "topics": [
     "3d-printing",
@@ -2988,135 +3257,153 @@
    ],
    "created_at": "2026-06-10T06:03:33Z",
    "pushed_at": "2026-12-03T06:48:13Z",
-   "stars_delta": 14
+   "stars_delta": 10
   },
   {
-   "full_name": "NVIDIA/skills",
-   "url": "https://github.com/NVIDIA/skills",
-   "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
-   "stars": 4336,
-   "language": "Python",
+   "full_name": "projectchrono/chrono",
+   "url": "https://github.com/projectchrono/chrono",
+   "description": "High-performance C++ library for multiphysics and multibody dynamics simulations",
+   "stars": 3200,
+   "language": "C++",
    "topics": [
-    "agent-skills",
-    "agentic-ai",
-    "ai-agents",
-    "claude-code",
-    "codex",
-    "coding-agents",
-    "cuda",
-    "developer-tools",
-    "llm",
-    "omniverse",
-    "physical-ai",
-    "rag",
+    "flexible-body",
+    "fluid-solid-interaction",
+    "granular-dynamics",
+    "modeling",
+    "multibody-dynamics",
+    "physics-engine",
+    "physics-simulation",
     "robotics",
-    "simulation"
+    "simulation",
+    "vehicle-dynamics"
    ],
-   "created_at": "2026-02-25T21:54:05Z",
-   "pushed_at": "2026-12-04T20:11:26Z",
-   "stars_delta": 13
+   "created_at": "2013-09-03T15:34:23Z",
+   "pushed_at": "2026-12-05T19:43:10Z",
+   "stars_delta": 9
   },
   {
-   "full_name": "datawhalechina/every-embodied",
-   "url": "https://github.com/datawhalechina/every-embodied",
-   "description": "仅需Python基础，从0构建自己的具身智能机器人；从0逐步构建VLA/OpenVLA/SmolVLA/Pi0， 深入理解具身智能",
-   "stars": 4656,
-   "language": "Jupyter Notebook",
+   "full_name": "harry7557558/spirula-studio",
+   "url": "https://github.com/harry7557558/spirula-studio",
+   "description": "Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.",
+   "stars": 2745,
+   "language": "C++",
    "topics": [
-    "embodied-agent",
-    "embodied-ai",
-    "embodied-intelligence",
-    "openvla",
-    "smolvla",
-    "vision-language-action-model"
+    "360-camera",
+    "3d-gaussian-splatting",
+    "3d-reconstruction",
+    "3dgs",
+    "3dgs-acceleration",
+    "computer-vision",
+    "cross-vendor",
+    "cuda",
+    "gaussian-splatting",
+    "mesh-generation",
+    "quantized-training",
+    "structure-from-motion",
+    "vram-optimization",
+    "vulkan"
    ],
-   "created_at": "2024-12-08T13:33:40Z",
-   "pushed_at": "2026-11-26T11:47:20Z",
-   "stars_delta": 13
+   "created_at": "2024-05-04T03:03:05Z",
+   "pushed_at": "2026-12-05T21:58:25Z",
+   "stars_delta": 9
   },
   {
-   "full_name": "Physical-Intelligence/openpi",
-   "url": "https://github.com/Physical-Intelligence/openpi",
-   "description": "",
-   "stars": 14856,
-   "language": "Python",
-   "topics": [],
-   "created_at": "2024-10-21T15:23:28Z",
-   "pushed_at": "2026-08-24T16:27:13Z",
-   "stars_delta": 13
-  },
-  {
-   "full_name": "hku-sail/SdLIP",
-   "url": "https://github.com/hku-sail/SdLIP",
-   "description": "Official code of \"What and Where: Side-Decoupled Language-Image Pre-Training\"",
-   "stars": 27,
-   "language": "Python",
+   "full_name": "dorianborian/sesame-robot",
+   "url": "https://github.com/dorianborian/sesame-robot",
+   "description": "An open and affordable mini quadruped robot based on ESP32.",
+   "stars": 5238,
+   "language": "C",
    "topics": [
-    "multimodal-llm",
-    "spatial-intelligence",
-    "vision-foundation-model",
-    "vla"
+    "hardware",
+    "robotics",
+    "walking-robot"
    ],
-   "created_at": "2026-12-02T06:28:48Z",
-   "pushed_at": "2026-12-02T12:57:51Z",
-   "stars_delta": 13
+   "created_at": "2025-11-21T18:30:15Z",
+   "pushed_at": "2026-11-14T22:35:46Z",
+   "stars_delta": 8
   },
   {
-   "full_name": "commaai/openpilot",
-   "url": "https://github.com/commaai/openpilot",
-   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-   "stars": 64309,
-   "language": "Python",
+   "full_name": "ob-f/OpenBot",
+   "url": "https://github.com/ob-f/OpenBot",
+   "description": "OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation.",
+   "stars": 3866,
+   "language": "Swift",
    "topics": [
-    "advanced-driver-assistance-systems",
-    "driver-assistance-systems",
-    "robotics"
+    "android",
+    "arduino",
+    "deeplearning",
+    "education",
+    "openbot",
+    "research",
+    "robot",
+    "robotics",
+    "smartphone"
    ],
-   "created_at": "2016-11-24T01:33:30Z",
-   "pushed_at": "2026-12-04T23:14:44Z",
-   "stars_delta": 12
+   "created_at": "2020-07-31T09:46:23Z",
+   "pushed_at": "2026-12-04T16:45:11Z",
+   "stars_delta": 8
   },
   {
-   "full_name": "LynnReal-AI/LynnReal",
-   "url": "https://github.com/LynnReal-AI/LynnReal",
-   "description": "Hand-controlled video world models with full-sequence and three-step causal generation.",
-   "stars": 225,
-   "language": "Python",
+   "full_name": "deeplethe/utopia",
+   "url": "https://github.com/deeplethe/utopia",
+   "description": "World's first open-source enterprise world model.",
+   "stars": 9024,
+   "language": "Rust",
    "topics": [
-    "camera-control",
-    "causal-generation",
-    "efficient-inference",
-    "hand-control",
-    "image-to-video",
-    "video-generation",
+    "agent-memory",
+    "bitemporal",
+    "graphrag",
+    "knowledge-base",
+    "knowledge-graph",
+    "llm",
+    "ontology",
+    "pgvector",
+    "postgresql",
+    "rag",
+    "rust",
+    "self-hosted",
+    "semantic-search",
+    "temporal-knowledge-graph",
     "world-model"
    ],
-   "created_at": "2026-11-15T05:45:18Z",
-   "pushed_at": "2026-11-28T14:10:40Z",
-   "stars_delta": 12
+   "created_at": "2026-08-07T19:33:17Z",
+   "pushed_at": "2026-12-05T00:19:14Z",
+   "stars_delta": 8
   },
   {
-   "full_name": "ant-research/4DAnyone",
-   "url": "https://github.com/ant-research/4DAnyone",
-   "description": "[SIGGRAPH Asia 2026] 4DAnyone: Create Anyone in 4D from a Casual Monocular Video",
-   "stars": 1582,
+   "full_name": "google-deepmind/mujoco_menagerie",
+   "url": "https://github.com/google-deepmind/mujoco_menagerie",
+   "description": "A collection of high-quality models for the MuJoCo physics engine, curated by Google DeepMind.",
+   "stars": 4515,
    "language": "Python",
    "topics": [
-    "4d-gaussian-splatting",
-    "generative-ai",
-    "generative-model",
-    "video-generation",
-    "video-world-model"
+    "mujoco",
+    "robotics"
    ],
-   "created_at": "2026-08-10T07:46:06Z",
-   "pushed_at": "2026-11-25T13:34:29Z",
-   "stars_delta": 12
+   "created_at": "2022-09-05T10:37:53Z",
+   "pushed_at": "2026-12-03T20:59:18Z",
+   "stars_delta": 7
+  },
+  {
+   "full_name": "KingKongRobotics/jumper",
+   "url": "https://github.com/KingKongRobotics/jumper",
+   "description": "🦀 Jumper — an crab robot.",
+   "stars": 3316,
+   "language": "Python",
+   "topics": [
+    "crab-robot",
+    "robot",
+    "robotics"
+   ],
+   "created_at": "2026-09-28T05:56:04Z",
+   "pushed_at": "2026-10-30T08:10:23Z",
+   "stars_delta": 7
   },
   {
    "full_name": "General-Sequences/sequence-ai",
    "url": "https://github.com/General-Sequences/sequence-ai",
    "description": "SequenceLink serves robot policies from GPUs anywhere: the policy runs on a GPU, and the robot connects to it over the internet. Works with openpi, LeRobot, GR00T and Octo, and with any policy written as a class. pip install sequence-ai",
-   "stars": 177,
+   "stars": 184,
    "language": "Python",
    "topics": [
     "action-chunking",
@@ -3142,117 +3429,31 @@
    ],
    "created_at": "2026-11-17T00:14:54Z",
    "pushed_at": "2026-12-04T20:27:54Z",
-   "stars_delta": 11
+   "stars_delta": 7
   },
   {
-   "full_name": "rsasaki0109/visloc-rs",
-   "url": "https://github.com/rsasaki0109/visloc-rs",
-   "description": "SfM, MVS, visual-inertial SLAM, 3D Gaussian Splatting and map-based localization in Rust",
-   "stars": 351,
-   "language": "Rust",
+   "full_name": "embodied-ai-nexus/Eden",
+   "url": "https://github.com/embodied-ai-nexus/Eden",
+   "description": "Agent native framework for robot learning with multi-physics for real2sim2real ",
+   "stars": 380,
+   "language": "Python",
    "topics": [
-    "3d-reconstruction",
-    "computer-vision",
-    "gaussian-splatting",
-    "localization",
+    "agentic-robotics",
+    "real2sim2real",
+    "reinforcement-learning",
+    "robot-learning",
     "robotics",
-    "rust",
-    "sfm",
-    "slam",
-    "visual-inertial-odometry",
-    "visual-slam"
+    "sim2sim"
    ],
-   "created_at": "2026-05-05T02:35:57Z",
-   "pushed_at": "2026-12-04T19:11:18Z",
-   "stars_delta": 11
-  },
-  {
-   "full_name": "huggingface/lerobot",
-   "url": "https://github.com/huggingface/lerobot",
-   "description": "🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning",
-   "stars": 29238,
-   "language": "Python",
-   "topics": [],
-   "created_at": "2024-01-26T15:50:41Z",
-   "pushed_at": "2026-12-04T18:05:59Z",
-   "stars_delta": 11
-  },
-  {
-   "full_name": "ob-f/OpenBot",
-   "url": "https://github.com/ob-f/OpenBot",
-   "description": "OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation.",
-   "stars": 3858,
-   "language": "Swift",
-   "topics": [
-    "android",
-    "arduino",
-    "deeplearning",
-    "education",
-    "openbot",
-    "research",
-    "robot",
-    "robotics",
-    "smartphone"
-   ],
-   "created_at": "2020-07-31T09:46:23Z",
-   "pushed_at": "2026-12-04T16:45:11Z",
-   "stars_delta": 10
-  },
-  {
-   "full_name": "eust-w/open-robotics-plugin",
-   "url": "https://github.com/eust-w/open-robotics-plugin",
-   "description": "Robotics agent skills (MuJoCo, perception, planning, sim2real, bring-up) for Claude Code, Antigravity, Codex, Gemini CLI, Cursor and more. Adapted from google-deepmind/robotics-antigravity-plugin (Apache-2.0).",
-   "stars": 286,
-   "language": "Python",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "claude-code",
-    "codex",
-    "cursor",
-    "gemini-cli",
-    "mujoco",
-    "robotics",
-    "sim2real"
-   ],
-   "created_at": "2026-11-25T17:42:27Z",
-   "pushed_at": "2026-11-30T09:56:55Z",
-   "stars_delta": 10
-  },
-  {
-   "full_name": "nerfstudio-project/gsplat",
-   "url": "https://github.com/nerfstudio-project/gsplat",
-   "description": "CUDA accelerated rasterization of gaussian splatting",
-   "stars": 6012,
-   "language": "Python",
-   "topics": [
-    "gaussian-splatting"
-   ],
-   "created_at": "2023-08-25T22:48:24Z",
-   "pushed_at": "2026-12-03T20:49:03Z",
-   "stars_delta": 10
-  },
-  {
-   "full_name": "newton-physics/newton",
-   "url": "https://github.com/newton-physics/newton",
-   "description": "An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.",
-   "stars": 6050,
-   "language": "Python",
-   "topics": [
-    "newton-physics",
-    "nvidia-warp",
-    "physics-simulation",
-    "robotics"
-   ],
-   "created_at": "2025-04-22T04:12:07Z",
-   "pushed_at": "2026-12-04T16:57:59Z",
-   "stars_delta": 9
+   "created_at": "2026-05-10T08:44:42Z",
+   "pushed_at": "2026-12-05T23:06:13Z",
+   "stars_delta": 7
   },
   {
    "full_name": "TianxingChen/Embodied-AI-Guide",
    "url": "https://github.com/TianxingChen/Embodied-AI-Guide",
    "description": "[Lumina具身智能社区] 具身智能技术指南 Embodied-AI-Guide",
-   "stars": 17137,
+   "stars": 17143,
    "language": null,
    "topics": [
     "embodied",
@@ -3265,190 +3466,142 @@
    ],
    "created_at": "2024-05-17T04:29:13Z",
    "pushed_at": "2026-11-17T19:28:33Z",
-   "stars_delta": 8
+   "stars_delta": 6
   },
   {
-   "full_name": "kornia/kornia",
-   "url": "https://github.com/kornia/kornia",
-   "description": "🐍 Geometric Computer Vision Library for Spatial AI",
-   "stars": 12511,
+   "full_name": "google-research/x-as-policies",
+   "url": "https://github.com/google-research/x-as-policies",
+   "description": "Official codebase for \"Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents\" (arXiv:2611.34778) — X-Harness, a modular policy-harness framework and evaluation suite across 8 simulation benchmarks.",
+   "stars": 65,
    "language": "Python",
    "topics": [
-    "artificial-intelligence",
-    "computer-vision",
-    "deep-learning",
-    "hacktoberfest",
-    "image-processing",
-    "machine-learning",
-    "neural-network",
-    "python",
-    "pytorch",
+    "agentic-robotics",
+    "embodied-ai",
+    "harness-engineering",
+    "manipulation",
+    "robot-learning",
     "robotics",
-    "spatial-ai"
-   ],
-   "created_at": "2018-08-22T10:31:37Z",
-   "pushed_at": "2026-12-04T10:29:07Z",
-   "stars_delta": 8
-  },
-  {
-   "full_name": "baidu-baige/LoongForge",
-   "url": "https://github.com/baidu-baige/LoongForge",
-   "description": "A high-performance framework for training LLMs, VLMs, diffusion, and embodied models on NVIDIA GPUs and Kunlun XPUs.  Supports  Pi0.5, GR00T-N1.7, FastWAM, Cosmos3, DreamZero, DeepSeek-V4,  GLM-5.3, Kimi-K3 and more.",
-   "stars": 1015,
-   "language": "Python",
-   "topics": [
-    "gpu",
-    "kunlun",
-    "llm",
-    "lora",
-    "megatron",
-    "mid-training",
-    "pretraining",
-    "sft",
-    "torch",
+    "vision-language-action",
     "vla",
     "vlm",
-    "wam",
-    "wan",
-    "xpu"
+    "x-harness"
    ],
-   "created_at": "2026-04-23T08:45:42Z",
-   "pushed_at": "2026-12-04T12:22:23Z",
-   "stars_delta": 8
+   "created_at": "2026-11-08T05:32:13Z",
+   "pushed_at": "2026-12-05T08:25:37Z",
+   "stars_delta": 6
   },
   {
-   "full_name": "google-deepmind/robotics-antigravity-plugin",
-   "url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
-   "description": "GDM Robotics Skills for agentic robotics workflows across simulation and real robots.",
-   "stars": 515,
-   "language": "Python",
-   "topics": [
-    "ai",
-    "antigravity",
-    "gemini",
-    "mujoco",
-    "robotics"
-   ],
-   "created_at": "2026-11-16T18:50:28Z",
-   "pushed_at": "2026-11-25T02:50:22Z",
-   "stars_delta": 8
-  },
-  {
-   "full_name": "carla-simulator/carla",
-   "url": "https://github.com/carla-simulator/carla",
-   "description": "Open-source simulator for autonomous driving research.",
-   "stars": 14767,
+   "full_name": "OpenHUTB/hutb",
+   "url": "https://github.com/OpenHUTB/hutb",
+   "description": "人机模拟器（Human-vehicle Simulator）",
+   "stars": 831,
    "language": "C++",
    "topics": [
     "ai",
+    "aircraft",
     "artificial-intelligence",
     "autonomous-driving",
-    "autonomous-vehicles",
-    "carla",
-    "carla-simulator",
-    "computer-vision",
-    "cross-platform",
+    "bridge",
     "deep-learning",
     "deep-reinforcement-learning",
-    "imitation-learning",
-    "research",
-    "ros",
+    "humanoid",
+    "robotics-simulation",
+    "ros2",
     "self-driving-car",
-    "simulator",
-    "ue4",
-    "unreal-engine-4"
+    "simulation",
+    "uav",
+    "unreal-engine",
+    "vehicle",
+    "vr"
    ],
-   "created_at": "2017-10-24T09:06:23Z",
-   "pushed_at": "2026-12-04T22:12:44Z",
-   "stars_delta": 8
+   "created_at": "2024-05-05T13:22:42Z",
+   "pushed_at": "2026-12-04T15:00:33Z",
+   "stars_delta": 6
   },
   {
-   "full_name": "nv-tlabs/lyra",
-   "url": "https://github.com/nv-tlabs/lyra",
-   "description": "Project Lyra: Open Generative 3D World Models",
-   "stars": 2974,
+   "full_name": "roboninecom/SO-ARM102",
+   "url": "https://github.com/roboninecom/SO-ARM102",
+   "description": "An open-source SO-ARM102 robot arm, successor to SO-ARM100 and SO-ARM101. LeRobot-compatible leader-follower kit for teleoperation and imitation learning, with improved rigidity, parallel gripper, STEP/STL files and BOM.",
+   "stars": 416,
    "language": "Python",
    "topics": [
-    "3d",
-    "diffusion",
-    "gaussians",
-    "video",
-    "world-model"
+    "3d-printing",
+    "imitation-learning",
+    "lerobot",
+    "open-hardware",
+    "robot-arm",
+    "robot-learning",
+    "robotics",
+    "so-100",
+    "so-101",
+    "so-102",
+    "so-arm",
+    "so-arm100",
+    "so-arm101",
+    "so-arm102",
+    "teleoperation"
    ],
-   "created_at": "2025-09-09T14:43:31Z",
-   "pushed_at": "2026-07-20T17:07:42Z",
-   "stars_delta": 8
+   "created_at": "2026-09-19T05:30:23Z",
+   "pushed_at": "2026-11-30T20:48:28Z",
+   "stars_delta": 6
   },
   {
-   "full_name": "DreamTechAI/Direct3D-S2",
-   "url": "https://github.com/DreamTechAI/Direct3D-S2",
-   "description": "[NeurIPS 2025] Direct3D‑S2: Gigascale 3D Generation Made Easy with Spatial Sparse Attention",
-   "stars": 1311,
+   "full_name": "Physical-Intelligence/openpi",
+   "url": "https://github.com/Physical-Intelligence/openpi",
+   "description": "",
+   "stars": 14862,
+   "language": "Python",
+   "topics": [],
+   "created_at": "2024-10-21T15:23:28Z",
+   "pushed_at": "2026-08-24T16:27:13Z",
+   "stars_delta": 6
+  },
+  {
+   "full_name": "google-deepmind/mujoco_playground",
+   "url": "https://github.com/google-deepmind/mujoco_playground",
+   "description": "An open-source library for sim and real robot demos curated by the MuJoCo team.",
+   "stars": 2368,
+   "language": "Python",
+   "topics": [],
+   "created_at": "2024-12-03T22:39:09Z",
+   "pushed_at": "2026-12-04T20:41:59Z",
+   "stars_delta": 6
+  },
+  {
+   "full_name": "harvard-edge/cs249r_book",
+   "url": "https://github.com/harvard-edge/cs249r_book",
+   "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
+   "stars": 30394,
    "language": "Python",
    "topics": [
-    "3d-aigc",
-    "3d-generation",
-    "3d-models",
-    "3d-reconstruction",
-    "3d-representation",
-    "genai-3d",
-    "image-to-3d"
-   ],
-   "created_at": "2025-05-23T05:59:32Z",
-   "pushed_at": "2025-09-26T06:22:00Z",
-   "stars_delta": 8
-  },
-  {
-   "full_name": "wxx827/EduWM",
-   "url": "https://github.com/wxx827/EduWM",
-   "description": "EduWM: Educational World Models for Prediction, Simulation, and Decision-Making",
-   "stars": 8,
-   "language": "TeX",
-   "topics": [
-    "awesome-list",
-    "education",
-    "knowledge-tracing",
-    "survey",
-    "world-models"
-   ],
-   "created_at": "2026-12-02T02:28:05Z",
-   "pushed_at": "2026-12-04T01:22:57Z",
-   "stars_delta": 8
-  },
-  {
-   "full_name": "huggingface/datasets",
-   "url": "https://github.com/huggingface/datasets",
-   "description": "🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools",
-   "stars": 22218,
-   "language": "Python",
-   "topics": [
-    "ai",
-    "arrow",
+    "agentic-ai",
+    "ai-agents",
     "artificial-intelligence",
-    "audio",
-    "bioinformatics",
-    "computer-vision",
-    "datasets",
+    "cloud-ml",
+    "computer-systems",
+    "courseware",
     "deep-learning",
-    "huggingface",
-    "llm",
+    "edge-machine-learning",
+    "embedded-ml",
+    "embodied-ai",
     "machine-learning",
-    "natural-language-processing",
-    "nlp",
-    "numpy",
-    "pandas",
-    "pytorch",
-    "robotics"
+    "machine-learning-systems",
+    "mlsys",
+    "mobile-ml",
+    "physical-ai",
+    "robotics",
+    "textbook",
+    "tinyml"
    ],
-   "created_at": "2020-03-26T09:23:22Z",
-   "pushed_at": "2026-12-04T13:24:24Z",
-   "stars_delta": 7
+   "created_at": "2023-09-06T19:31:06Z",
+   "pushed_at": "2026-12-05T18:28:40Z",
+   "stars_delta": 5
   },
   {
    "full_name": "ArduPilot/ardupilot",
    "url": "https://github.com/ArduPilot/ardupilot",
    "description": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
-   "stars": 16487,
+   "stars": 16492,
    "language": "C++",
    "topics": [
     "arducopter",
@@ -3473,148 +3626,37 @@
     "ugv"
    ],
    "created_at": "2013-01-09T00:58:52Z",
-   "pushed_at": "2026-12-04T21:27:00Z",
-   "stars_delta": 7
+   "pushed_at": "2026-12-05T22:42:54Z",
+   "stars_delta": 5
   },
   {
-   "full_name": "ShutongLiang/Neural-State-OS",
-   "url": "https://github.com/ShutongLiang/Neural-State-OS",
-   "description": "Calibrated internal-state modulation, readout, and neural observability for local dense language models.",
-   "stars": 458,
+   "full_name": "kornia/kornia",
+   "url": "https://github.com/kornia/kornia",
+   "description": "🐍 Geometric Computer Vision Library for Spatial AI",
+   "stars": 12516,
    "language": "Python",
    "topics": [
-    "activation-steering",
-    "affective-computing",
-    "embodied-ai",
-    "gemma",
-    "mechanistic-interpretability",
-    "mlx",
+    "artificial-intelligence",
+    "computer-vision",
+    "deep-learning",
+    "hacktoberfest",
+    "image-processing",
+    "machine-learning",
+    "neural-network",
+    "python",
     "pytorch",
-    "representation-engineering"
-   ],
-   "created_at": "2026-11-14T16:36:55Z",
-   "pushed_at": "2026-11-14T20:45:14Z",
-   "stars_delta": 7
-  },
-  {
-   "full_name": "ace-trump-tech/MindPaw",
-   "url": "https://github.com/ace-trump-tech/MindPaw",
-   "description": "🐕 MindPaw — 基于 ESP8266 的开源桌面四足机器狗，支持语音、手势、网页遥控、豆包 AI 对话与 PAD 情感交互。可选 AI Infra 网关，适合机器人入门、嵌入式 AI、边缘 Agent 与 HRI 研究。",
-   "stars": 2826,
-   "language": "C++",
-   "topics": [
-    "esp32",
-    "esp8266",
-    "vla"
-   ],
-   "created_at": "2026-05-26T05:24:10Z",
-   "pushed_at": "2026-10-15T01:13:38Z",
-   "stars_delta": 7
-  },
-  {
-   "full_name": "LuwuDynamics/xgoduck_hardware",
-   "url": "https://github.com/LuwuDynamics/xgoduck_hardware",
-   "description": "Build your own robot duck. XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, adapted from Pollen Robotics' Microduck. Includes mechanical models, PCB designs, a BOM, and an assembly guide. Build it, explore its motion, and make it your own.",
-   "stars": 2104,
-   "language": "Game Maker Language",
-   "topics": [
-    "3d-printing",
-    "arduino",
-    "bipedal-robots",
-    "diy",
-    "legged-robots",
-    "microduck",
-    "robotics"
-   ],
-   "created_at": "2026-09-24T08:39:53Z",
-   "pushed_at": "2026-11-30T09:42:27Z",
-   "stars_delta": 7
-  },
-  {
-   "full_name": "changxuanfan/RoboTeam",
-   "url": "https://github.com/changxuanfan/RoboTeam",
-   "description": "RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time ",
-   "stars": 62,
-   "language": "Python",
-   "topics": [
-    "benchmark",
-    "llm-agents",
-    "mujoco",
-    "multi-agent",
-    "real-time",
-    "robot-manipulation",
     "robotics",
-    "vision-language-models"
+    "spatial-ai"
    ],
-   "created_at": "2026-10-28T02:11:33Z",
-   "pushed_at": "2026-11-28T07:54:29Z",
-   "stars_delta": 7
-  },
-  {
-   "full_name": "wgsxm/PartCrafter",
-   "url": "https://github.com/wgsxm/PartCrafter",
-   "description": "[NeurIPS 2025] PartCrafter: Structured 3D Mesh Generation via Compositional Latent Diffusion Transformers",
-   "stars": 2549,
-   "language": "Python",
-   "topics": [
-    "3d",
-    "3d-generation",
-    "3d-object-generation",
-    "3d-object-reconstruction",
-    "3d-reconstruction",
-    "3d-scene-generation",
-    "3d-scene-reconstruction",
-    "image-to-3d"
-   ],
-   "created_at": "2025-06-09T06:13:50Z",
-   "pushed_at": "2026-04-16T18:41:43Z",
-   "stars_delta": 7
-  },
-  {
-   "full_name": "isaac-sim/IsaacSim",
-   "url": "https://github.com/isaac-sim/IsaacSim",
-   "description": "NVIDIA Isaac Sim™ is an open-source application on NVIDIA Omniverse for developing, simulating, and testing AI-driven robots in realistic virtual environments.",
-   "stars": 4584,
-   "language": "Python",
-   "topics": [],
-   "created_at": "2025-05-28T18:38:18Z",
-   "pushed_at": "2026-11-16T17:45:37Z",
-   "stars_delta": 7
-  },
-  {
-   "full_name": "dorianborian/sesame-robot",
-   "url": "https://github.com/dorianborian/sesame-robot",
-   "description": "An open and affordable mini quadruped robot based on ESP32.",
-   "stars": 5230,
-   "language": "C",
-   "topics": [
-    "hardware",
-    "robotics",
-    "walking-robot"
-   ],
-   "created_at": "2025-11-21T18:30:15Z",
-   "pushed_at": "2026-11-14T22:35:46Z",
-   "stars_delta": 6
-  },
-  {
-   "full_name": "google-deepmind/mujoco_menagerie",
-   "url": "https://github.com/google-deepmind/mujoco_menagerie",
-   "description": "A collection of high-quality models for the MuJoCo physics engine, curated by Google DeepMind.",
-   "stars": 4508,
-   "language": "Python",
-   "topics": [
-    "mujoco",
-    "robotics"
-   ],
-   "created_at": "2022-09-05T10:37:53Z",
-   "pushed_at": "2026-12-03T20:59:18Z",
-   "stars_delta": 6
+   "created_at": "2018-08-22T10:31:37Z",
+   "pushed_at": "2026-12-05T16:20:08Z",
+   "stars_delta": 5
   },
   {
    "full_name": "sailab-ai/NablaMimic",
    "url": "https://github.com/sailab-ai/NablaMimic",
    "description": "Ultra-Efficient Humanoid Control with Differentiable Simulation.",
-   "stars": 222,
+   "stars": 227,
    "language": "Shell",
    "topics": [
     "differentiable-simulation",
@@ -3629,202 +3671,113 @@
    ],
    "created_at": "2026-10-30T12:14:24Z",
    "pushed_at": "2026-12-02T11:40:31Z",
-   "stars_delta": 6
+   "stars_delta": 5
   },
   {
-   "full_name": "niconielsen32/open-reality-view",
-   "url": "https://github.com/niconielsen32/open-reality-view",
-   "description": "Research replica of a surround-camera 'reality view': a causal, streaming 3D world rendered from a free virtual camera. Non-commercial research use.",
-   "stars": 159,
-   "language": "Python",
+   "full_name": "datawhalechina/easy-rl",
+   "url": "https://github.com/datawhalechina/easy-rl",
+   "description": "强化学习中文教程（蘑菇书🍄），在线阅读地址：https://datawhalechina.github.io/easy-rl/",
+   "stars": 14958,
+   "language": "Jupyter Notebook",
    "topics": [
-    "argoverse",
-    "autonomous-driving",
-    "gaussian-splatting",
-    "novel-view-synthesis",
-    "world-model"
+    "a3c",
+    "ddpg",
+    "deep-reinforcement-learning",
+    "double-dqn",
+    "dqn",
+    "dueling-dqn",
+    "easy-rl",
+    "imitation-learning",
+    "policy-gradient",
+    "ppo",
+    "q-learning",
+    "reinforcement-learning",
+    "sarsa",
+    "td3"
    ],
-   "created_at": "2026-12-01T10:57:32Z",
-   "pushed_at": "2026-12-02T02:01:42Z",
-   "stars_delta": 6
+   "created_at": "2020-07-03T02:08:38Z",
+   "pushed_at": "2026-11-22T10:34:28Z",
+   "stars_delta": 5
   },
   {
-   "full_name": "yuhangdai427/NoPeWorld",
-   "url": "https://github.com/yuhangdai427/NoPeWorld",
-   "description": "Non-penetrating World Models",
-   "stars": 131,
+   "full_name": "ifm-ai/PAN2",
+   "url": "https://github.com/ifm-ai/PAN2",
+   "description": "Training code for PAN2, a open foundation world model for physical intelligence ",
+   "stars": 130,
    "language": "Python",
    "topics": [
-    "benchmark",
-    "diffusion-transformer",
-    "video-generation",
-    "video-world-model",
-    "world-model"
-   ],
-   "created_at": "2026-11-20T09:26:09Z",
-   "pushed_at": "2026-11-23T04:03:19Z",
-   "stars_delta": 6
-  },
-  {
-   "full_name": "SkyworkAI/Matrix-3D",
-   "url": "https://github.com/SkyworkAI/Matrix-3D",
-   "description": "Generate large-scale explorable 3D scenes with high-quality panorama videos from a single image or text prompt.",
-   "stars": 869,
-   "language": "Python",
-   "topics": [
-    "3d-generation",
-    "3d-reconstruction",
-    "3d-scene-generation",
-    "aigc",
-    "aigc3d",
-    "genie",
-    "genie3",
-    "graphics",
-    "image-to-3d",
-    "image-to-video",
-    "panorama-synthesis",
-    "scene-generation",
-    "text-to-3d",
-    "text-to-video",
-    "video-generation",
+    "open-source",
+    "physical-ai",
+    "robotics",
+    "world-model",
+    "world-modeling",
     "world-models"
    ],
-   "created_at": "2025-08-11T09:48:27Z",
-   "pushed_at": "2025-11-25T10:42:48Z",
-   "stars_delta": 6
+   "created_at": "2026-11-05T20:09:03Z",
+   "pushed_at": "2026-11-05T20:15:42Z",
+   "stars_delta": 5
   },
   {
-   "full_name": "robbyant-research/Map2SLAM",
-   "url": "https://github.com/robbyant-research/Map2SLAM",
-   "description": "From streaming map prediction to real-time SLAM, powered by LingBot-Map.",
-   "stars": 37,
-   "language": "Python",
+   "full_name": "questdb/questdb",
+   "url": "https://github.com/questdb/questdb",
+   "description": "QuestDB is a high performance, open-source, time-series database",
+   "stars": 17577,
+   "language": "Java",
    "topics": [
-    "lingbot-map",
-    "slam",
-    "visual-slam"
-   ],
-   "created_at": "2026-11-06T13:21:35Z",
-   "pushed_at": "2026-12-04T07:52:11Z",
-   "stars_delta": 6
-  },
-  {
-   "full_name": "VAST-AI-Research/TripoSR",
-   "url": "https://github.com/VAST-AI-Research/TripoSR",
-   "description": "TripoSR: Fast 3D Object Reconstruction from a Single Image",
-   "stars": 7573,
-   "language": "Python",
-   "topics": [
-    "3d-assets",
-    "3d-reconstruction",
-    "feed-forward-3d",
-    "generative-3d",
-    "tripo"
-   ],
-   "created_at": "2024-02-07T10:31:04Z",
-   "pushed_at": "2026-06-04T07:11:09Z",
-   "stars_delta": 6
-  },
-  {
-   "full_name": "NVIDIA/Isaac-GR00T",
-   "url": "https://github.com/NVIDIA/Isaac-GR00T",
-   "description": "NVIDIA Isaac GR00T N1.7 -  A Foundation Model for Generalist Robots.",
-   "stars": 8443,
-   "language": "Python",
-   "topics": [],
-   "created_at": "2025-03-11T18:34:24Z",
-   "pushed_at": "2026-11-17T22:53:19Z",
-   "stars_delta": 6
-  },
-  {
-   "full_name": "zauberzeug/nicegui",
-   "url": "https://github.com/zauberzeug/nicegui",
-   "description": "Create web-based user interfaces with Python. The nice way.",
-   "stars": 16382,
-   "language": "Python",
-   "topics": [
-    "frontend",
-    "gui",
-    "interaction",
-    "interface",
-    "interfaces",
-    "python",
+    "apache-arrow",
+    "capital-markets",
+    "database",
+    "historian",
+    "kdb",
+    "low-latency",
+    "market-data",
+    "parquet",
+    "quantitative-finance",
+    "questdb",
+    "real-time-analytics",
     "robotics",
-    "scripting",
-    "toolkit",
-    "webapp",
-    "website"
+    "scada",
+    "sql",
+    "stream-processing",
+    "telemetry",
+    "tick-data",
+    "time-series",
+    "time-series-database",
+    "tsdb"
    ],
-   "created_at": "2021-05-07T13:55:05Z",
-   "pushed_at": "2026-12-04T16:25:42Z",
-   "stars_delta": 5
+   "created_at": "2014-04-28T23:29:15Z",
+   "pushed_at": "2026-12-05T22:03:37Z",
+   "stars_delta": 4
   },
   {
-   "full_name": "DLR-RM/stable-baselines3",
-   "url": "https://github.com/DLR-RM/stable-baselines3",
-   "description": "PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms. ",
-   "stars": 14106,
-   "language": "Python",
+   "full_name": "Adam-CAD/CADAM",
+   "url": "https://github.com/Adam-CAD/CADAM",
+   "description": "CADAM is the open source text-to-CAD web application",
+   "stars": 5480,
+   "language": "TypeScript",
    "topics": [
-    "baselines",
-    "gsde",
-    "gym",
-    "machine-learning",
-    "openai",
-    "python",
-    "pytorch",
-    "reinforcement-learning",
-    "reinforcement-learning-algorithms",
+    "agents",
+    "ai",
+    "ai-agents",
+    "cad",
+    "llms",
+    "mechnical-engineering",
+    "openscad",
+    "react",
     "robotics",
-    "sb3",
-    "sde",
-    "stable-baselines",
-    "toolbox"
+    "stl",
+    "text-to-cad",
+    "wasm"
    ],
-   "created_at": "2020-05-05T05:52:26Z",
-   "pushed_at": "2026-11-28T12:50:20Z",
-   "stars_delta": 5
-  },
-  {
-   "full_name": "rerun-io/rerun",
-   "url": "https://github.com/rerun-io/rerun",
-   "description": "Visualize, query, and stream to train on multimodal robotics data.",
-   "stars": 11918,
-   "language": "Rust",
-   "topics": [
-    "computer-vision",
-    "cpp",
-    "multimodal",
-    "python",
-    "robotics",
-    "rust",
-    "visualization"
-   ],
-   "created_at": "2022-04-08T07:30:05Z",
-   "pushed_at": "2026-12-04T23:03:59Z",
-   "stars_delta": 5
-  },
-  {
-   "full_name": "isaac-sim/IsaacLab",
-   "url": "https://github.com/isaac-sim/IsaacLab",
-   "description": "Unified framework for robot learning with multi-physics/renderer support",
-   "stars": 8795,
-   "language": "Python",
-   "topics": [
-    "isaac-sim",
-    "omniverse-kit-extension",
-    "robot-learning",
-    "robotics"
-   ],
-   "created_at": "2022-11-16T23:55:13Z",
-   "pushed_at": "2026-12-04T21:37:28Z",
-   "stars_delta": 5
+   "created_at": "2025-09-01T17:53:58Z",
+   "pushed_at": "2026-11-26T22:41:29Z",
+   "stars_delta": 4
   },
   {
    "full_name": "ros-navigation/navigation2",
    "url": "https://github.com/ros-navigation/navigation2",
    "description": "ROS 2 Navigation Framework and System",
-   "stars": 5145,
+   "stars": 5149,
    "language": "C++",
    "topics": [
     "navigation",
@@ -3832,8 +3785,129 @@
     "ros2"
    ],
    "created_at": "2018-05-29T23:35:08Z",
-   "pushed_at": "2026-12-04T14:25:37Z",
-   "stars_delta": 5
+   "pushed_at": "2026-12-05T18:10:03Z",
+   "stars_delta": 4
+  },
+  {
+   "full_name": "enactic/openarm",
+   "url": "https://github.com/enactic/openarm",
+   "description": "A fully open-source humanoid arm for physical AI research and deployment in contact-rich environments.",
+   "stars": 3753,
+   "language": "MDX",
+   "topics": [
+    "bilateral-teleoperation",
+    "force-feedback",
+    "genesis",
+    "gravity-compensation",
+    "humanoid-robot",
+    "imitation-learning",
+    "machine-learning",
+    "moveit2",
+    "mujoco",
+    "open-source",
+    "openarm",
+    "python",
+    "reinforcement-learning",
+    "robot",
+    "robot-arm",
+    "robotics",
+    "ros2",
+    "teleoperation"
+   ],
+   "created_at": "2024-09-29T06:13:42Z",
+   "pushed_at": "2026-11-30T11:03:46Z",
+   "stars_delta": 4
+  },
+  {
+   "full_name": "RLinf/RLinf",
+   "url": "https://github.com/RLinf/RLinf",
+   "description": "RLinf: Reinforcement Learning Infrastructure for Embodied and Agentic AI",
+   "stars": 5790,
+   "language": "Python",
+   "topics": [
+    "agentic-ai",
+    "embodied-ai",
+    "reinforcement-learning",
+    "rl-infra",
+    "rlinf",
+    "vla-rl"
+   ],
+   "created_at": "2025-08-14T03:52:19Z",
+   "pushed_at": "2026-12-05T15:51:10Z",
+   "stars_delta": 4
+  },
+  {
+   "full_name": "datawhalechina/every-embodied",
+   "url": "https://github.com/datawhalechina/every-embodied",
+   "description": "仅需Python基础，从0构建自己的具身智能机器人；从0逐步构建VLA/OpenVLA/SmolVLA/Pi0， 深入理解具身智能",
+   "stars": 4660,
+   "language": "Jupyter Notebook",
+   "topics": [
+    "embodied-agent",
+    "embodied-ai",
+    "embodied-intelligence",
+    "openvla",
+    "smolvla",
+    "vision-language-action-model"
+   ],
+   "created_at": "2024-12-08T13:33:40Z",
+   "pushed_at": "2026-11-26T11:47:20Z",
+   "stars_delta": 4
+  },
+  {
+   "full_name": "NVlabs/ProtoMotions",
+   "url": "https://github.com/NVlabs/ProtoMotions",
+   "description": "ProtoMotions is a GPU-accelerated simulation and learning framework for training physically simulated digital humans and humanoid robots.",
+   "stars": 2532,
+   "language": "Python",
+   "topics": [
+    "character-animation",
+    "digital-human",
+    "humanoid",
+    "humanoid-robots",
+    "physics-simulation",
+    "reinforcement-learning"
+   ],
+   "created_at": "2024-09-24T08:41:56Z",
+   "pushed_at": "2026-12-01T19:38:32Z",
+   "stars_delta": 4
+  },
+  {
+   "full_name": "LuwuDynamics/xgoduck_hardware",
+   "url": "https://github.com/LuwuDynamics/xgoduck_hardware",
+   "description": "Build your own robot duck. XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, adapted from Pollen Robotics' Microduck. Includes mechanical models, PCB designs, a BOM, and an assembly guide. Build it, explore its motion, and make it your own.",
+   "stars": 2108,
+   "language": "Game Maker Language",
+   "topics": [
+    "3d-printing",
+    "arduino",
+    "bipedal-robots",
+    "diy",
+    "legged-robots",
+    "microduck",
+    "robotics"
+   ],
+   "created_at": "2026-09-24T08:39:53Z",
+   "pushed_at": "2026-11-30T09:42:27Z",
+   "stars_delta": 4
+  },
+  {
+   "full_name": "real2worlds2real/real2worlds2real",
+   "url": "https://github.com/real2worlds2real/real2worlds2real",
+   "description": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+   "stars": 243,
+   "language": "Python",
+   "topics": [
+    "agentic-robotics",
+    "physics-simulation",
+    "real2sim",
+    "robot-learning",
+    "robot-manipulation",
+    "sim2real"
+   ],
+   "created_at": "2026-11-26T09:01:59Z",
+   "pushed_at": "2026-12-02T19:41:45Z",
+   "stars_delta": 4
   }
  ],
  "watchlist_releases": [],
@@ -3850,7 +3924,7 @@
      "full_name": "HybridRobotics/supermimic",
      "url": "https://github.com/HybridRobotics/supermimic",
      "description": "Humanoid whole-body motion tracking with one differentiable world model.",
-     "stars": 2242,
+     "stars": 2252,
      "language": "Python",
      "topics": [],
      "created_at": "2026-11-10T10:46:56Z",
@@ -3864,7 +3938,7 @@
      "full_name": "HybridRobotics/mjlab_research",
      "url": "https://github.com/HybridRobotics/mjlab_research",
      "description": "mjlab with the motion-tracking extensions SuperMimic uses.",
-     "stars": 57,
+     "stars": 58,
      "language": "Python",
      "topics": [],
      "created_at": "2026-11-10T11:38:04Z",
@@ -3875,6 +3949,45 @@
     }
    ],
    "search_hits": [
+    {
+     "full_name": "ShangGuanPeiYin/A2-SuperMimic",
+     "url": "https://github.com/ShangGuanPeiYin/A2-SuperMimic",
+     "description": "",
+     "stars": 0,
+     "language": "C++",
+     "topics": [],
+     "created_at": "2026-12-05T12:44:54Z",
+     "pushed_at": "2026-12-05T13:46:48Z",
+     "sources": [
+      "search"
+     ]
+    },
+    {
+     "full_name": "Seungtae451/supermimic-v10-weights",
+     "url": "https://github.com/Seungtae451/supermimic-v10-weights",
+     "description": "weights",
+     "stars": 0,
+     "language": "Python",
+     "topics": [],
+     "created_at": "2026-12-05T07:48:13Z",
+     "pushed_at": "2026-12-05T07:51:26Z",
+     "sources": [
+      "search"
+     ]
+    },
+    {
+     "full_name": "jiajun-gao/SuperMimic_reproduce",
+     "url": "https://github.com/jiajun-gao/SuperMimic_reproduce",
+     "description": "",
+     "stars": 0,
+     "language": "Python",
+     "topics": [],
+     "created_at": "2026-12-05T05:00:40Z",
+     "pushed_at": "2026-12-05T12:10:46Z",
+     "sources": [
+      "search"
+     ]
+    },
     {
      "full_name": "Jacky12254/Gmr2SonicOrSupermimic",
      "url": "https://github.com/Jacky12254/Gmr2SonicOrSupermimic",
@@ -3896,20 +4009,7 @@
      "language": "Python",
      "topics": [],
      "created_at": "2026-12-03T15:13:10Z",
-     "pushed_at": "2026-12-03T15:14:22Z",
-     "sources": [
-      "search"
-     ]
-    },
-    {
-     "full_name": "Iris152/go2-supermimic-Terrain-Grounded-Imagination",
-     "url": "https://github.com/Iris152/go2-supermimic-Terrain-Grounded-Imagination",
-     "description": "",
-     "stars": 1,
-     "language": "Python",
-     "topics": [],
-     "created_at": "2026-12-03T08:18:36Z",
-     "pushed_at": "2026-12-03T08:28:51Z",
+     "pushed_at": "2026-12-05T02:58:54Z",
      "sources": [
       "search"
      ]
@@ -3928,6 +4028,33 @@
      ]
     },
     {
+     "full_name": "zbrteamo/unitree-isaaclab3-sim2real-migrator",
+     "url": "https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator",
+     "description": "Zero-dependency Unitree Isaac Lab 3.0 & SuperMimic H2X (e37cf27829) sim-to-real offline preflight auditor (26/26 unit tests) for G1, Go2, R1, H2/H2X & As2.",
+     "stars": 0,
+     "language": "Python",
+     "topics": [
+      "isaac-lab",
+      "motion-tracking",
+      "mujoco",
+      "onnxruntime",
+      "robotics",
+      "sim2real",
+      "supermimic",
+      "unitree",
+      "unitree-as2",
+      "unitree-g1",
+      "unitree-h2",
+      "unitree-r1",
+      "unitree-sdk2"
+     ],
+     "created_at": "2026-12-02T05:24:10Z",
+     "pushed_at": "2026-12-05T22:30:56Z",
+     "sources": [
+      "search"
+     ]
+    },
+    {
      "full_name": "sly3601/supermimic",
      "url": "https://github.com/sly3601/supermimic",
      "description": "SYSU219 SuperMimic ROS 2 Humble deployment and policy model",
@@ -3935,7 +4062,7 @@
      "language": "C++",
      "topics": [],
      "created_at": "2026-12-01T12:30:15Z",
-     "pushed_at": "2026-12-04T05:50:38Z",
+     "pushed_at": "2026-12-05T05:55:55Z",
      "sources": [
       "search"
      ]
@@ -3944,7 +4071,7 @@
      "full_name": "RoboticsResearchHubVN/blinkReactor",
      "url": "https://github.com/RoboticsResearchHubVN/blinkReactor",
      "description": "Physics-aware humanoid motion retargeting: an open reproduction of ReActor trained with a differentiable world model (InstantTrack/SuperMimic) on mjlab + MuJoCo Warp. Verified on the Unitree G1.",
-     "stars": 20,
+     "stars": 25,
      "language": "Python",
      "topics": [
       "humanoid",
@@ -3969,33 +4096,7 @@
       "world-model"
      ],
      "created_at": "2026-11-30T22:11:33Z",
-     "pushed_at": "2026-12-03T16:47:49Z",
-     "sources": [
-      "search"
-     ]
-    },
-    {
-     "full_name": "1700188979/supermimic_reproduce",
-     "url": "https://github.com/1700188979/supermimic_reproduce",
-     "description": "负载作用下人形机器人全身运动模仿方法研究",
-     "stars": 1,
-     "language": "Python",
-     "topics": [],
-     "created_at": "2026-11-30T10:25:42Z",
-     "pushed_at": "2026-12-03T14:40:47Z",
-     "sources": [
-      "search"
-     ]
-    },
-    {
-     "full_name": "xdrshjr/Supermimic-EXP",
-     "url": "https://github.com/xdrshjr/Supermimic-EXP",
-     "description": "Supermimic-EXP",
-     "stars": 0,
-     "language": "Python",
-     "topics": [],
-     "created_at": "2026-11-30T09:25:20Z",
-     "pushed_at": "2026-12-03T12:44:45Z",
+     "pushed_at": "2026-12-05T01:23:52Z",
      "sources": [
       "search"
      ]
@@ -4014,6 +4115,19 @@
      ]
     },
     {
+     "full_name": "Lain-Ego0/sdog_supermimic",
+     "url": "https://github.com/Lain-Ego0/sdog_supermimic",
+     "description": "基于 MjLab 的四足运动控制与 SuperMimic 速度跟踪",
+     "stars": 16,
+     "language": "Python",
+     "topics": [],
+     "created_at": "2026-11-28T08:08:59Z",
+     "pushed_at": "2026-12-05T13:04:01Z",
+     "sources": [
+      "search"
+     ]
+    },
+    {
      "full_name": "Iris152/supermimic-SPI-go2",
      "url": "https://github.com/Iris152/supermimic-SPI-go2",
      "description": "",
@@ -4022,6 +4136,19 @@
      "topics": [],
      "created_at": "2026-11-27T04:59:53Z",
      "pushed_at": "2026-12-04T05:23:12Z",
+     "sources": [
+      "search"
+     ]
+    },
+    {
+     "full_name": "fortune-teller-wyh/supermimic-go2w-v1",
+     "url": "https://github.com/fortune-teller-wyh/supermimic-go2w-v1",
+     "description": "",
+     "stars": 3,
+     "language": "Python",
+     "topics": [],
+     "created_at": "2026-11-27T04:43:23Z",
+     "pushed_at": "2026-12-05T17:31:35Z",
      "sources": [
       "search"
      ]
@@ -4040,19 +4167,6 @@
      ]
     },
     {
-     "full_name": "lzj082415/K1_supermimic_dr",
-     "url": "https://github.com/lzj082415/K1_supermimic_dr",
-     "description": "train_k1 with supermimic",
-     "stars": 0,
-     "language": "Python",
-     "topics": [],
-     "created_at": "2026-11-26T03:10:01Z",
-     "pushed_at": "2026-12-03T08:06:37Z",
-     "sources": [
-      "search"
-     ]
-    },
-    {
      "full_name": "lucidrains/supermimic-pytorch",
      "url": "https://github.com/lucidrains/supermimic-pytorch",
      "description": "Unofficial implementation of Supermimic, Scaling Humanoid Whole-Body Control with One Differentiable World Model, from Qiayuan Liao et al. of Berkeley",
@@ -4066,33 +4180,7 @@
       "world-model"
      ],
      "created_at": "2026-11-16T13:53:58Z",
-     "pushed_at": "2026-12-04T13:35:12Z",
-     "sources": [
-      "search"
-     ]
-    },
-    {
-     "full_name": "HUSTforever/Uni-SuperMimic",
-     "url": "https://github.com/HUSTforever/Uni-SuperMimic",
-     "description": "G1 continuous motion-to-policy pipeline: video/NPZ -> CSV -> finetune -> physics eval -> TorchScript -> closed-loop verification",
-     "stars": 0,
-     "language": "Python",
-     "topics": [],
-     "created_at": "2026-11-06T14:43:49Z",
-     "pushed_at": "2026-12-04T06:53:58Z",
-     "sources": [
-      "search"
-     ]
-    },
-    {
-     "full_name": "yagami-light7/Foothold_with_SuperMimic",
-     "url": "https://github.com/yagami-light7/Foothold_with_SuperMimic",
-     "description": "基于supermimic范式，进行人形机器人步态规划研究(foothold & locomotion)",
-     "stars": 3,
-     "language": "Python",
-     "topics": [],
-     "created_at": "2026-11-02T13:22:00Z",
-     "pushed_at": "2026-12-04T15:37:09Z",
+     "pushed_at": "2026-12-05T01:13:04Z",
      "sources": [
       "search"
      ]
@@ -4106,9 +4194,9 @@
   }
  ],
  "counts": {
-  "new_repos": 370,
-  "tracked": 1810,
-  "with_growth": 330,
+  "new_repos": 319,
+  "tracked": 1759,
+  "with_growth": 240,
   "releases": 0,
   "oss_signals": 1
  }
